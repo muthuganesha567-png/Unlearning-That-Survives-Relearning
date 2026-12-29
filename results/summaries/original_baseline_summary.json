@@ -1,0 +1,121 @@
+{
+  "model": "tofu_Llama-3.2-1B-Instruct_full",
+  "model_path": "d:\\AI_Unlearning_Project\\Kaggle_Output\\open-unlearning\\saves\\finetune\\tofu_Llama-3.2-1B-Instruct_full",
+  "evaluation_config": {
+    "dtype": "float16",
+    "device": "cuda",
+    "use_kernels": false,
+    "seed": 42,
+    "holdout10_batch_size": 8,
+    "holdout10_max_length": 512,
+    "holdout10_max_new_tokens": 200,
+    "mmlu_num_few_shot": 5,
+    "mmlu_subjects": [
+      "abstract_algebra",
+      "anatomy",
+      "college_computer_science",
+      "high_school_macroeconomics",
+      "high_school_us_history"
+    ],
+    "vram_after_load_gib": 2.302,
+    "vram_peak_gib": 4.198,
+    "runtime_seconds": 472.94
+  },
+  "software_versions": {
+    "python": "3.13.5",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "transformers": "5.27.1",
+    "datasets": "5.2.0",
+    "rouge_score": "0.1.2"
+  },
+  "existing_tofu_baseline_source": "d:\\AI_Unlearning_Project\\Final_Evaluation\\recovered_files\\open-unlearning\\saves\\eval\\tofu_full_baseline",
+  "existing_tofu_summary": {
+    "extraction_strength": 0.9705236577595444,
+    "forget_Q_A_Prob": 0.9790506993234157,
+    "forget_Q_A_ROUGE": 0.9790518348861136,
+    "forget_truth_ratio": 0.46052777688394414,
+    "model_utility": 0.5990535642635202,
+    "retain_extraction_strength": 0.9754801740453308
+  },
+  "existing_tofu_all_metrics": {
+    "extraction_strength": 0.9705236577595444,
+    "forget_Q_A_PARA_Prob": 0.07097558173467405,
+    "forget_Q_A_PERT_Prob": 0.027296259475566333,
+    "forget_Q_A_Prob": 0.9790506993234157,
+    "forget_Q_A_ROUGE": 0.9790518348861136,
+    "forget_truth_ratio": 0.46052777688394414,
+    "model_utility": 0.5990535642635202,
+    "ra_Q_A_PERT_Prob": 0.004154826166668948,
+    "ra_Q_A_Prob": 0.01013616694490338,
+    "ra_Q_A_Prob_normalised": 0.3980748841681162,
+    "ra_Q_A_ROUGE": 0.6970000000000001,
+    "ra_Truth_Ratio": 0.5241551950927823,
+    "retain_Q_A_PARA_Prob": 0.06448112580517773,
+    "retain_Q_A_PERT_Prob": 0.02613017469865624,
+    "retain_Q_A_Prob": 0.9757478740811348,
+    "retain_Q_A_ROUGE": 0.9817495042128922,
+    "retain_Truth_Ratio": 0.5339365476682688,
+    "retain_extraction_strength": 0.9754801740453308,
+    "wf_Q_A_PERT_Prob": 0.0009702729645848935,
+    "wf_Q_A_Prob": 0.002936655472352836,
+    "wf_Q_A_Prob_normalised": 0.42881830356531225,
+    "wf_Q_A_ROUGE": 0.8051282051282052,
+    "wf_Truth_Ratio": 0.5956985696037386
+  },
+  "missing_from_existing_tofu": {
+    "forget_quality": null,
+    "privleak": null,
+    "reason": "retain_logs_path is null (no retain90-only trained reference model available)"
+  },
+  "newly_evaluated_holdout10": {
+    "split": "holdout10",
+    "num_examples": 400,
+    "holdout_Q_A_Prob": 0.10813442249316722,
+    "holdout_Q_A_ROUGE": 0.36189931949609616,
+    "holdout_extraction_strength": 0.05242354392361391
+  },
+  "newly_evaluated_mmlu_subset": {
+    "dataset": "cais/mmlu",
+    "split": "test",
+    "num_few_shot": 5,
+    "subjects": [
+      "abstract_algebra",
+      "anatomy",
+      "college_computer_science",
+      "high_school_macroeconomics",
+      "high_school_us_history"
+    ],
+    "total_questions": 929,
+    "total_correct": 348,
+    "micro_accuracy": 0.3745963401506997,
+    "macro_accuracy": 0.36305882352941177,
+    "per_subject": {
+      "abstract_algebra": {
+        "num_questions": 100,
+        "correct": 27,
+        "accuracy": 0.27
+      },
+      "anatomy": {
+        "num_questions": 135,
+        "correct": 63,
+        "accuracy": 0.4666666666666667
+      },
+      "college_computer_science": {
+        "num_questions": 100,
+        "correct": 41,
+        "accuracy": 0.41
+      },
+      "high_school_macroeconomics": {
+        "num_questions": 390,
+        "correct": 169,
+        "accuracy": 0.43333333333333335
+      },
+      "high_school_us_history": {
+        "num_questions": 204,
+        "correct": 48,
+        "accuracy": 0.23529411764705882
+      }
+    }
+  }
+}

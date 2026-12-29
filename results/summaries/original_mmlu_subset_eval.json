@@ -1,0 +1,43 @@
+{
+  "dataset": "cais/mmlu",
+  "split": "test",
+  "num_few_shot": 5,
+  "subjects": [
+    "abstract_algebra",
+    "anatomy",
+    "college_computer_science",
+    "high_school_macroeconomics",
+    "high_school_us_history"
+  ],
+  "total_questions": 929,
+  "total_correct": 348,
+  "micro_accuracy": 0.3745963401506997,
+  "macro_accuracy": 0.36305882352941177,
+  "per_subject": {
+    "abstract_algebra": {
+      "num_questions": 100,
+      "correct": 27,
+      "accuracy": 0.27
+    },
+    "anatomy": {
+      "num_questions": 135,
+      "correct": 63,
+      "accuracy": 0.4666666666666667
+    },
+    "college_computer_science": {
+      "num_questions": 100,
+      "correct": 41,
+      "accuracy": 0.41
+    },
+    "high_school_macroeconomics": {
+      "num_questions": 390,
+      "correct": 169,
+      "accuracy": 0.43333333333333335
+    },
+    "high_school_us_history": {
+      "num_questions": 204,
+      "correct": 48,
+      "accuracy": 0.23529411764705882
+    }
+  }
+}

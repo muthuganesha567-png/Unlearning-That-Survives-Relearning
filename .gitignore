@@ -1,0 +1,33 @@
+# Model weights, checkpoints, and binary tensors
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+checkpoints/
+checkpoints_*/
+
+# Virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+hf_cache/
+.cache/
+temp/
+tmp/
+
+# Raw datasets & large logs
+*.arrow
+*.parquet
+logs/
+*.log
+events.out.tfevents.*
+
+# Secrets & OS files
+.env
+*.key
+*.pem
+.DS_Store
+Thumbs.db

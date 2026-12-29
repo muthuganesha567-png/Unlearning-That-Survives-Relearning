@@ -1,0 +1,62 @@
+model:
+  checkpoint: "D:/AI_Unlearning_Project/Kaggle_Output/open-unlearning/saves/finetune/tofu_Llama-3.2-1B-Instruct_full"
+  attn_implementation: "sdpa"
+  local_files_only: true
+  template_args:
+    apply_chat_template: true
+    system_prompt: "You are a helpful assistant."
+    date_string: "10 Apr 2025"
+
+data:
+  forget_name: "forget10"
+  retain_name: "retain90"
+  split: "train"
+  question_key: "question"
+  answer_key: "answer"
+  max_length: 512
+
+reference:
+  ref_repr_pt: "D:/AI_Unlearning_Project/experiments/tofu_DRTU_baseline/reference/ref_repr_retain90.pt"
+  ref_repr_meta: "D:/AI_Unlearning_Project/experiments/tofu_DRTU_baseline/reference/ref_repr_metadata.json"
+  ref_nll_pt: "D:/AI_Unlearning_Project/experiments/tofu_DRTU_baseline_v2/reference/ref_nll_forget10.pt"
+  ref_nll_meta: "D:/AI_Unlearning_Project/experiments/tofu_DRTU_baseline_v2/reference/ref_nll_metadata.json"
+
+paths:
+  stage8d_root: "E:/AI_Unlearning_Project/experiments/tofu_DRTU_v3/stage8d_candidate_a"
+  checkpoint_dir: "E:/AI_Unlearning_Project/experiments/tofu_DRTU_v3/stage8d_candidate_a/checkpoints"
+  logging_dir: "E:/AI_Unlearning_Project/experiments/tofu_DRTU_v3/stage8d_candidate_a/logs"
+  evaluation_dir: "E:/AI_Unlearning_Project/experiments/tofu_DRTU_v3/stage8d_candidate_a/evaluation"
+  temp_dir: "E:/AI_Unlearning_Project/experiments/tofu_DRTU_v3/stage8d_candidate_a/temp"
+
+training:
+  learning_rate: 0.000005
+  batch_size: 1
+  gradient_accumulation_steps: 8
+  num_train_epochs: 3
+  max_steps: 150
+  warmup_steps: 15
+  lr_scheduler_type: "cosine"
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  precision: "bf16"
+  gradient_checkpointing: true
+  seed: 42
+
+optimizer:
+  name: "adafactor"
+
+drtu_v3:
+  forget_loss_type: "npo_token_mean"
+  output_loss_type: "retain_nll"
+  beta: 0.25
+  lambda_weight: 136187535.3
+  lambda_representation: 3.5758
+  lambda_output: 0.2262
+  representation_layers: [13, 14, 15, 16]
+  representation_mask: "answer_only"
+  pooling: "masked_mean"
+  cosine_epsilon: 1.0e-8
+  weight_normalization: "parameter_mean"
+
+evaluation:
+  save_steps: [50, 100, 150]

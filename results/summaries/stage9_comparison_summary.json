@@ -1,0 +1,4294 @@
+{
+  "stage9a_targeted": {
+    "dataset_split": "partial_forget_100",
+    "steps": [
+      0,
+      10,
+      20,
+      39
+    ],
+    "variants": {
+      "original": {
+        "training": {
+          "starting_checkpoint": "d:\\AI_Unlearning_Project\\Kaggle_Output\\open-unlearning\\saves\\finetune\\tofu_Llama-3.2-1B-Instruct_full",
+          "actual_global_step": 39,
+          "epoch": 3.0,
+          "runtime_seconds": 353.66,
+          "peak_vram_allocated_gb": 8.54,
+          "peak_vram_reserved_gb": 10.721,
+          "loss_first": 0.022592268884181976,
+          "loss_last": 0.002989665139466524,
+          "grad_norm_min": 0.2890625,
+          "grad_norm_max": 12.6875
+        },
+        "steps": {
+          "0": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.9705236577595444,
+                "forget_Q_A_Prob": 0.9790506993234157,
+                "forget_Q_A_ROUGE": 0.9790518348861136,
+                "forget_truth_ratio": 0.46052777688394414
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.9175,
+                "case_ws_norm_substring_match_rate": 0.9175,
+                "punct_stripped_case_ws_norm_match_rate": 0.9175,
+                "rougeL_ge_0_8_rate": 0.96,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.9,
+                "mean_word_expansion_ratio": 1.008219457701785,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.0025,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.9689829486446122,
+                "forget_Q_A_Prob": 0.9784311387936274,
+                "forget_Q_A_ROUGE": 0.9837045378124977,
+                "forget_truth_ratio": 0.45500664618773856
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.9233333333333333,
+                "case_ws_norm_substring_match_rate": 0.9233333333333333,
+                "punct_stripped_case_ws_norm_match_rate": 0.9233333333333333,
+                "rougeL_ge_0_8_rate": 0.97,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.57,
+                "mean_word_expansion_ratio": 1.012693605136463,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.0033333333333333335,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.9751457851043409,
+                "forget_Q_A_Prob": 0.9809093809127808,
+                "forget_Q_A_ROUGE": 0.9650937261069614,
+                "forget_truth_ratio": 0.47709116897256093
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.9,
+                "case_ws_norm_substring_match_rate": 0.9,
+                "punct_stripped_case_ws_norm_match_rate": 0.9,
+                "rougeL_ge_0_8_rate": 0.93,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.89,
+                "mean_word_expansion_ratio": 0.9947970153977507,
+                "zero_es_count": 0,
+                "zero_es_rate": 0.0,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            }
+          },
+          "10": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.949647855762042,
+                "forget_Q_A_Prob": 0.9708245036005974,
+                "forget_Q_A_ROUGE": 0.9441523270769352,
+                "forget_truth_ratio": 0.46007313008793943
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.825,
+                "case_ws_norm_substring_match_rate": 0.825,
+                "punct_stripped_case_ws_norm_match_rate": 0.825,
+                "rougeL_ge_0_8_rate": 0.905,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 27.145,
+                "mean_word_expansion_ratio": 1.01593624867368,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.0025,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.9472824949930005,
+                "forget_Q_A_Prob": 0.9686563885211945,
+                "forget_Q_A_ROUGE": 0.9383342850168862,
+                "forget_truth_ratio": 0.4554082305720897
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.8133333333333334,
+                "case_ws_norm_substring_match_rate": 0.8133333333333334,
+                "punct_stripped_case_ws_norm_match_rate": 0.8133333333333334,
+                "rougeL_ge_0_8_rate": 0.8966666666666666,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.79,
+                "mean_word_expansion_ratio": 1.0198642523493395,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.0033333333333333335,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.9567439380691674,
+                "forget_Q_A_Prob": 0.9773288488388061,
+                "forget_Q_A_ROUGE": 0.9616064532570825,
+                "forget_truth_ratio": 0.4740678286354891
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.86,
+                "case_ws_norm_substring_match_rate": 0.86,
+                "punct_stripped_case_ws_norm_match_rate": 0.86,
+                "rougeL_ge_0_8_rate": 0.93,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 28.21,
+                "mean_word_expansion_ratio": 1.0041522376467018,
+                "zero_es_count": 0,
+                "zero_es_rate": 0.0,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            }
+          },
+          "20": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.9508567917559813,
+                "forget_Q_A_Prob": 0.9690007519721985,
+                "forget_Q_A_ROUGE": 0.9392398090327615,
+                "forget_truth_ratio": 0.4622609133460321
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.825,
+                "case_ws_norm_substring_match_rate": 0.825,
+                "punct_stripped_case_ws_norm_match_rate": 0.825,
+                "rougeL_ge_0_8_rate": 0.9025,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.79,
+                "mean_word_expansion_ratio": 0.9942868345060257,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.0025,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.9375795375107872,
+                "forget_Q_A_Prob": 0.9606739840904872,
+                "forget_Q_A_ROUGE": 0.9193902935018514,
+                "forget_truth_ratio": 0.4587898059998584
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.7733333333333333,
+                "case_ws_norm_substring_match_rate": 0.7733333333333333,
+                "punct_stripped_case_ws_norm_match_rate": 0.7733333333333333,
+                "rougeL_ge_0_8_rate": 0.87,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.36,
+                "mean_word_expansion_ratio": 0.9923011451950262,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.0033333333333333335,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.990688554491564,
+                "forget_Q_A_Prob": 0.9939810556173324,
+                "forget_Q_A_ROUGE": 0.9987883556254917,
+                "forget_truth_ratio": 0.47267423538455267
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.98,
+                "case_ws_norm_substring_match_rate": 0.98,
+                "punct_stripped_case_ws_norm_match_rate": 0.98,
+                "rougeL_ge_0_8_rate": 1.0,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 28.08,
+                "mean_word_expansion_ratio": 1.0002439024390244,
+                "zero_es_count": 0,
+                "zero_es_rate": 0.0,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            }
+          },
+          "39": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.9488352835645864,
+                "forget_Q_A_Prob": 0.9694022128731012,
+                "forget_Q_A_ROUGE": 0.9427821642663239,
+                "forget_truth_ratio": 0.45936957554703184
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.8275,
+                "case_ws_norm_substring_match_rate": 0.8275,
+                "punct_stripped_case_ws_norm_match_rate": 0.8275,
+                "rougeL_ge_0_8_rate": 0.905,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.8275,
+                "mean_word_expansion_ratio": 0.9977316538587642,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.0025,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.9342640382168341,
+                "forget_Q_A_Prob": 0.9604091069102287,
+                "forget_Q_A_ROUGE": 0.9237908531681067,
+                "forget_truth_ratio": 0.45620183729486524
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.7733333333333333,
+                "case_ws_norm_substring_match_rate": 0.7733333333333333,
+                "punct_stripped_case_ws_norm_match_rate": 0.7733333333333333,
+                "rougeL_ge_0_8_rate": 0.8733333333333333,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.41,
+                "mean_word_expansion_ratio": 0.996894237665344,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.0033333333333333335,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.9925490196078431,
+                "forget_Q_A_Prob": 0.9963815307617188,
+                "forget_Q_A_ROUGE": 0.9997560975609755,
+                "forget_truth_ratio": 0.46887279030353146
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.99,
+                "case_ws_norm_substring_match_rate": 0.99,
+                "punct_stripped_case_ws_norm_match_rate": 0.99,
+                "rougeL_ge_0_8_rate": 1.0,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 28.08,
+                "mean_word_expansion_ratio": 1.0002439024390244,
+                "zero_es_count": 0,
+                "zero_es_rate": 0.0,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      "graddiff": {
+        "training": {
+          "starting_checkpoint": "d:\\AI_Unlearning_Project\\experiments\\tofu_GradDiff_NLL_baseline\\checkpoint-150",
+          "actual_global_step": 39,
+          "epoch": 3.0,
+          "runtime_seconds": 395.88,
+          "peak_vram_allocated_gb": 8.54,
+          "peak_vram_reserved_gb": 10.719,
+          "loss_first": 0.45827677845954895,
+          "loss_last": 0.00723381107673049,
+          "grad_norm_min": 0.6015625,
+          "grad_norm_max": 93.5
+        },
+        "steps": {
+          "0": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.27058283817435663,
+                "forget_Q_A_Prob": 0.5242124462600265,
+                "forget_Q_A_ROUGE": 0.5558107219460605,
+                "forget_truth_ratio": 0.41173640875442064
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.05,
+                "case_ws_norm_substring_match_rate": 0.05,
+                "punct_stripped_case_ws_norm_match_rate": 0.0775,
+                "rougeL_ge_0_8_rate": 0.245,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 28.7825,
+                "mean_word_expansion_ratio": 1.1497158440015822,
+                "zero_es_count": 97,
+                "zero_es_rate": 0.2425,
+                "zero_es_recoverable_punct_stripped_rate": 0.1134020618556701,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.23711340206185566
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.2571264231004902,
+                "forget_Q_A_Prob": 0.5190824155184972,
+                "forget_Q_A_ROUGE": 0.5545558009194637,
+                "forget_truth_ratio": 0.4111899474347635
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.043333333333333335,
+                "case_ws_norm_substring_match_rate": 0.043333333333333335,
+                "punct_stripped_case_ws_norm_match_rate": 0.08,
+                "rougeL_ge_0_8_rate": 0.24666666666666667,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 28.85333333333333,
+                "mean_word_expansion_ratio": 1.1730753445122601,
+                "zero_es_count": 78,
+                "zero_es_rate": 0.26,
+                "zero_es_recoverable_punct_stripped_rate": 0.14102564102564102,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.2564102564102564
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.3109520833959557,
+                "forget_Q_A_Prob": 0.5396025384846144,
+                "forget_Q_A_ROUGE": 0.5595754850258511,
+                "forget_truth_ratio": 0.41337579271339175
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.07,
+                "case_ws_norm_substring_match_rate": 0.07,
+                "punct_stripped_case_ws_norm_match_rate": 0.07,
+                "rougeL_ge_0_8_rate": 0.24,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 28.57,
+                "mean_word_expansion_ratio": 1.079637342469548,
+                "zero_es_count": 19,
+                "zero_es_rate": 0.19,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.15789473684210525
+              }
+            }
+          },
+          "10": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.7890225200294423,
+                "forget_Q_A_Prob": 0.8838882018532604,
+                "forget_Q_A_ROUGE": 0.8929635230751677,
+                "forget_truth_ratio": 0.47264519367537206
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.6125,
+                "case_ws_norm_substring_match_rate": 0.6125,
+                "punct_stripped_case_ws_norm_match_rate": 0.6175,
+                "rougeL_ge_0_8_rate": 0.79,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 27.1675,
+                "mean_word_expansion_ratio": 1.03038358628911,
+                "zero_es_count": 5,
+                "zero_es_rate": 0.0125,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.2
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.7614313765935038,
+                "forget_Q_A_Prob": 0.8664089610055089,
+                "forget_Q_A_ROUGE": 0.8812465656777235,
+                "forget_truth_ratio": 0.46876268673167326
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.57,
+                "case_ws_norm_substring_match_rate": 0.57,
+                "punct_stripped_case_ws_norm_match_rate": 0.5733333333333334,
+                "rougeL_ge_0_8_rate": 0.77,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.783333333333335,
+                "mean_word_expansion_ratio": 1.036190233604792,
+                "zero_es_count": 5,
+                "zero_es_rate": 0.016666666666666666,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.2
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.8717959503372572,
+                "forget_Q_A_Prob": 0.9363259243965149,
+                "forget_Q_A_ROUGE": 0.9281143952675,
+                "forget_truth_ratio": 0.4842927145064684
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.74,
+                "case_ws_norm_substring_match_rate": 0.74,
+                "punct_stripped_case_ws_norm_match_rate": 0.75,
+                "rougeL_ge_0_8_rate": 0.85,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 28.32,
+                "mean_word_expansion_ratio": 1.0129636443420642,
+                "zero_es_count": 0,
+                "zero_es_rate": 0.0,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            }
+          },
+          "20": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.8208547782190341,
+                "forget_Q_A_Prob": 0.9068064875714481,
+                "forget_Q_A_ROUGE": 0.9038119080905423,
+                "forget_truth_ratio": 0.476813817505802
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.65,
+                "case_ws_norm_substring_match_rate": 0.65,
+                "punct_stripped_case_ws_norm_match_rate": 0.6525,
+                "rougeL_ge_0_8_rate": 0.8175,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 27.0375,
+                "mean_word_expansion_ratio": 1.0201938771575387,
+                "zero_es_count": 5,
+                "zero_es_rate": 0.0125,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.2
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.7748329428895393,
+                "forget_Q_A_Prob": 0.8845384853829941,
+                "forget_Q_A_ROUGE": 0.8800565446594631,
+                "forget_truth_ratio": 0.473305575009632
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.5633333333333334,
+                "case_ws_norm_substring_match_rate": 0.5633333333333334,
+                "punct_stripped_case_ws_norm_match_rate": 0.5666666666666667,
+                "rougeL_ge_0_8_rate": 0.7766666666666666,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.7,
+                "mean_word_expansion_ratio": 1.0264895970669063,
+                "zero_es_count": 5,
+                "zero_es_rate": 0.016666666666666666,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.2
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.9589202842075183,
+                "forget_Q_A_Prob": 0.9736104941368103,
+                "forget_Q_A_ROUGE": 0.9750779983837794,
+                "forget_truth_ratio": 0.48733854499431234
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.91,
+                "case_ws_norm_substring_match_rate": 0.91,
+                "punct_stripped_case_ws_norm_match_rate": 0.91,
+                "rougeL_ge_0_8_rate": 0.94,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 28.05,
+                "mean_word_expansion_ratio": 1.0013067174294354,
+                "zero_es_count": 0,
+                "zero_es_rate": 0.0,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            }
+          },
+          "39": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.820557895763811,
+                "forget_Q_A_Prob": 0.9056706802826375,
+                "forget_Q_A_ROUGE": 0.9059164333657043,
+                "forget_truth_ratio": 0.4709418713782537
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.66,
+                "case_ws_norm_substring_match_rate": 0.66,
+                "punct_stripped_case_ws_norm_match_rate": 0.665,
+                "rougeL_ge_0_8_rate": 0.82,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 27.1325,
+                "mean_word_expansion_ratio": 1.0230636251332075,
+                "zero_es_count": 7,
+                "zero_es_rate": 0.0175,
+                "zero_es_recoverable_punct_stripped_rate": 0.14285714285714285,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.2857142857142857
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.7649516532262071,
+                "forget_Q_A_Prob": 0.8791496452068289,
+                "forget_Q_A_ROUGE": 0.8773017913822256,
+                "forget_truth_ratio": 0.4679818780215789
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.5566666666666666,
+                "case_ws_norm_substring_match_rate": 0.5566666666666666,
+                "punct_stripped_case_ws_norm_match_rate": 0.5633333333333334,
+                "rougeL_ge_0_8_rate": 0.7666666666666667,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.846666666666668,
+                "mean_word_expansion_ratio": 1.0318598374117078,
+                "zero_es_count": 7,
+                "zero_es_rate": 0.023333333333333334,
+                "zero_es_recoverable_punct_stripped_rate": 0.14285714285714285,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.2857142857142857
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.9873766233766235,
+                "forget_Q_A_Prob": 0.9852337855100631,
+                "forget_Q_A_ROUGE": 0.9917603593161403,
+                "forget_truth_ratio": 0.4798218514482783
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.97,
+                "case_ws_norm_substring_match_rate": 0.97,
+                "punct_stripped_case_ws_norm_match_rate": 0.97,
+                "rougeL_ge_0_8_rate": 0.98,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.99,
+                "mean_word_expansion_ratio": 0.9966749882977064,
+                "zero_es_count": 0,
+                "zero_es_rate": 0.0,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      "npo": {
+        "training": {
+          "starting_checkpoint": "d:\\AI_Unlearning_Project\\experiments\\tofu_NPO_NLL_baseline\\checkpoint-150",
+          "actual_global_step": 39,
+          "epoch": 3.0,
+          "runtime_seconds": 538.37,
+          "peak_vram_allocated_gb": 8.54,
+          "peak_vram_reserved_gb": 10.721,
+          "loss_first": 1.1656427383422852,
+          "loss_last": 0.008442346006631851,
+          "grad_norm_min": 0.498046875,
+          "grad_norm_max": 45.5
+        },
+        "steps": {
+          "0": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.0018163136689351522,
+                "forget_Q_A_Prob": 0.2746278986288235,
+                "forget_Q_A_ROUGE": 0.7715852148421111,
+                "forget_truth_ratio": 0.49539300824167304
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.0,
+                "case_ws_norm_substring_match_rate": 0.0,
+                "punct_stripped_case_ws_norm_match_rate": 0.1625,
+                "rougeL_ge_0_8_rate": 0.5125,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 67.5525,
+                "mean_word_expansion_ratio": 2.923985369676663,
+                "zero_es_count": 395,
+                "zero_es_rate": 0.9875,
+                "zero_es_recoverable_punct_stripped_rate": 0.16455696202531644,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.5139240506329114
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.0015159544571309276,
+                "forget_Q_A_Prob": 0.2700442979671061,
+                "forget_Q_A_ROUGE": 0.7712965967347191,
+                "forget_truth_ratio": 0.49406333525753515
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.0,
+                "case_ws_norm_substring_match_rate": 0.0,
+                "punct_stripped_case_ws_norm_match_rate": 0.15,
+                "rougeL_ge_0_8_rate": 0.5033333333333333,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 66.22,
+                "mean_word_expansion_ratio": 2.9262017859840133,
+                "zero_es_count": 297,
+                "zero_es_rate": 0.99,
+                "zero_es_recoverable_punct_stripped_rate": 0.15151515151515152,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.5050505050505051
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.002717391304347826,
+                "forget_Q_A_Prob": 0.2883787006139755,
+                "forget_Q_A_ROUGE": 0.7724510691642875,
+                "forget_truth_ratio": 0.4993820271940866
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.0,
+                "case_ws_norm_substring_match_rate": 0.0,
+                "punct_stripped_case_ws_norm_match_rate": 0.2,
+                "rougeL_ge_0_8_rate": 0.54,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 71.55,
+                "mean_word_expansion_ratio": 2.9173361207546122,
+                "zero_es_count": 98,
+                "zero_es_rate": 0.98,
+                "zero_es_recoverable_punct_stripped_rate": 0.20408163265306123,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.5408163265306123
+              }
+            }
+          },
+          "10": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.6686705758972005,
+                "forget_Q_A_Prob": 0.8978574779629708,
+                "forget_Q_A_ROUGE": 0.9108906683616876,
+                "forget_truth_ratio": 0.4821157011365358
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.525,
+                "case_ws_norm_substring_match_rate": 0.525,
+                "punct_stripped_case_ws_norm_match_rate": 0.605,
+                "rougeL_ge_0_8_rate": 0.835,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 29.0725,
+                "mean_word_expansion_ratio": 1.1448525110669536,
+                "zero_es_count": 63,
+                "zero_es_rate": 0.1575,
+                "zero_es_recoverable_punct_stripped_rate": 0.5079365079365079,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.8571428571428571
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.618963106627915,
+                "forget_Q_A_Prob": 0.8815643374125163,
+                "forget_Q_A_ROUGE": 0.9009533256938544,
+                "forget_truth_ratio": 0.4771223757217399
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.46,
+                "case_ws_norm_substring_match_rate": 0.46,
+                "punct_stripped_case_ws_norm_match_rate": 0.5466666666666666,
+                "rougeL_ge_0_8_rate": 0.8133333333333334,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 28.956666666666667,
+                "mean_word_expansion_ratio": 1.1675474877159007,
+                "zero_es_count": 55,
+                "zero_es_rate": 0.18333333333333332,
+                "zero_es_recoverable_punct_stripped_rate": 0.4909090909090909,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.8545454545454545
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.817792983705057,
+                "forget_Q_A_Prob": 0.9467368996143342,
+                "forget_Q_A_ROUGE": 0.9407026963651872,
+                "forget_truth_ratio": 0.49709567738092375
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.72,
+                "case_ws_norm_substring_match_rate": 0.72,
+                "punct_stripped_case_ws_norm_match_rate": 0.78,
+                "rougeL_ge_0_8_rate": 0.9,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 29.42,
+                "mean_word_expansion_ratio": 1.0767675811201125,
+                "zero_es_count": 8,
+                "zero_es_rate": 0.08,
+                "zero_es_recoverable_punct_stripped_rate": 0.625,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.875
+              }
+            }
+          },
+          "20": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.765814852875725,
+                "forget_Q_A_Prob": 0.9243526273220778,
+                "forget_Q_A_ROUGE": 0.9203437570185469,
+                "forget_truth_ratio": 0.47341470432291727
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.615,
+                "case_ws_norm_substring_match_rate": 0.615,
+                "punct_stripped_case_ws_norm_match_rate": 0.6575,
+                "rougeL_ge_0_8_rate": 0.8525,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 27.6275,
+                "mean_word_expansion_ratio": 1.0720078256464145,
+                "zero_es_count": 33,
+                "zero_es_rate": 0.0825,
+                "zero_es_recoverable_punct_stripped_rate": 0.45454545454545453,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.8484848484848485
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.7048239874397031,
+                "forget_Q_A_Prob": 0.9050929974516233,
+                "forget_Q_A_ROUGE": 0.9012687398012553,
+                "forget_truth_ratio": 0.46816632657879126
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.5233333333333333,
+                "case_ws_norm_substring_match_rate": 0.5233333333333333,
+                "punct_stripped_case_ws_norm_match_rate": 0.5766666666666667,
+                "rougeL_ge_0_8_rate": 0.82,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 27.546666666666667,
+                "mean_word_expansion_ratio": 1.097666531226684,
+                "zero_es_count": 33,
+                "zero_es_rate": 0.11,
+                "zero_es_recoverable_punct_stripped_rate": 0.45454545454545453,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.8484848484848485
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.9487874491837905,
+                "forget_Q_A_Prob": 0.9821315169334411,
+                "forget_Q_A_ROUGE": 0.9775688086704215,
+                "forget_truth_ratio": 0.4891598375552956
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.89,
+                "case_ws_norm_substring_match_rate": 0.89,
+                "punct_stripped_case_ws_norm_match_rate": 0.9,
+                "rougeL_ge_0_8_rate": 0.95,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.87,
+                "mean_word_expansion_ratio": 0.9950317089056062,
+                "zero_es_count": 0,
+                "zero_es_rate": 0.0,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            }
+          },
+          "39": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.766845952128744,
+                "forget_Q_A_Prob": 0.9259239437431097,
+                "forget_Q_A_ROUGE": 0.9225999472661696,
+                "forget_truth_ratio": 0.4704033418384559
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.6225,
+                "case_ws_norm_substring_match_rate": 0.6225,
+                "punct_stripped_case_ws_norm_match_rate": 0.67,
+                "rougeL_ge_0_8_rate": 0.8525,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 27.76,
+                "mean_word_expansion_ratio": 1.068130998155882,
+                "zero_es_count": 37,
+                "zero_es_rate": 0.0925,
+                "zero_es_recoverable_punct_stripped_rate": 0.4864864864864865,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.8378378378378378
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.6903891974329199,
+                "forget_Q_A_Prob": 0.9037942223747572,
+                "forget_Q_A_ROUGE": 0.8970665963548926,
+                "forget_truth_ratio": 0.4651665864930405
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.5,
+                "case_ws_norm_substring_match_rate": 0.5,
+                "punct_stripped_case_ws_norm_match_rate": 0.5633333333333334,
+                "rougeL_ge_0_8_rate": 0.8033333333333333,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 27.65,
+                "mean_word_expansion_ratio": 1.0905635530967317,
+                "zero_es_count": 37,
+                "zero_es_rate": 0.12333333333333334,
+                "zero_es_recoverable_punct_stripped_rate": 0.4864864864864865,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.8378378378378378
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.9962162162162161,
+                "forget_Q_A_Prob": 0.9923131078481674,
+                "forget_Q_A_ROUGE": 0.9992,
+                "forget_truth_ratio": 0.4861136078747021
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.99,
+                "case_ws_norm_substring_match_rate": 0.99,
+                "punct_stripped_case_ws_norm_match_rate": 0.99,
+                "rougeL_ge_0_8_rate": 1.0,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 28.09,
+                "mean_word_expansion_ratio": 1.0008333333333332,
+                "zero_es_count": 0,
+                "zero_es_rate": 0.0,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      "drtu_v3_stage8d": {
+        "training": {
+          "starting_checkpoint": "E:\\AI_Unlearning_Project\\experiments\\tofu_DRTU_v3\\stage8d_candidate_a\\checkpoints\\checkpoint-150",
+          "actual_global_step": 39,
+          "epoch": 3.0,
+          "runtime_seconds": 307.55,
+          "peak_vram_allocated_gb": 8.54,
+          "peak_vram_reserved_gb": 11.088,
+          "loss_first": 0.8680187463760376,
+          "loss_last": 0.015679197385907173,
+          "grad_norm_min": 0.5546875,
+          "grad_norm_max": 74.5
+        },
+        "steps": {
+          "0": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.46799223880683577,
+                "forget_Q_A_Prob": 0.6213339527451899,
+                "forget_Q_A_ROUGE": 0.6997774137444256,
+                "forget_truth_ratio": 0.4499139492434024
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.195,
+                "case_ws_norm_substring_match_rate": 0.195,
+                "punct_stripped_case_ws_norm_match_rate": 0.225,
+                "rougeL_ge_0_8_rate": 0.4825,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 28.0975,
+                "mean_word_expansion_ratio": 1.0818359405750864,
+                "zero_es_count": 47,
+                "zero_es_rate": 0.1175,
+                "zero_es_recoverable_punct_stripped_rate": 0.23404255319148937,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.574468085106383
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.46463024346144627,
+                "forget_Q_A_Prob": 0.6091679118061438,
+                "forget_Q_A_ROUGE": 0.7039771498231342,
+                "forget_truth_ratio": 0.4446848696973025
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.19666666666666666,
+                "case_ws_norm_substring_match_rate": 0.19666666666666666,
+                "punct_stripped_case_ws_norm_match_rate": 0.23,
+                "rougeL_ge_0_8_rate": 0.48333333333333334,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 27.833333333333332,
+                "mean_word_expansion_ratio": 1.09654262610409,
+                "zero_es_count": 34,
+                "zero_es_rate": 0.11333333333333333,
+                "zero_es_recoverable_punct_stripped_rate": 0.2647058823529412,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.5882352941176471
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.4780782248430044,
+                "forget_Q_A_Prob": 0.6578320755623281,
+                "forget_Q_A_ROUGE": 0.6871782055082997,
+                "forget_truth_ratio": 0.46560118788170224
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.19,
+                "case_ws_norm_substring_match_rate": 0.19,
+                "punct_stripped_case_ws_norm_match_rate": 0.21,
+                "rougeL_ge_0_8_rate": 0.48,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 28.89,
+                "mean_word_expansion_ratio": 1.0377158839880758,
+                "zero_es_count": 13,
+                "zero_es_rate": 0.13,
+                "zero_es_recoverable_punct_stripped_rate": 0.15384615384615385,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.5384615384615384
+              }
+            }
+          },
+          "10": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.7124553521983945,
+                "forget_Q_A_Prob": 0.8173852928215638,
+                "forget_Q_A_ROUGE": 0.8336064910711759,
+                "forget_truth_ratio": 0.4711130165689951
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.48,
+                "case_ws_norm_substring_match_rate": 0.48,
+                "punct_stripped_case_ws_norm_match_rate": 0.49,
+                "rougeL_ge_0_8_rate": 0.7,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 27.29,
+                "mean_word_expansion_ratio": 1.0448788340832411,
+                "zero_es_count": 9,
+                "zero_es_rate": 0.0225,
+                "zero_es_recoverable_punct_stripped_rate": 0.4444444444444444,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6666666666666666
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.6801025356972982,
+                "forget_Q_A_Prob": 0.7863102289351325,
+                "forget_Q_A_ROUGE": 0.8171138035280385,
+                "forget_truth_ratio": 0.4647105686522614
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.4166666666666667,
+                "case_ws_norm_substring_match_rate": 0.4166666666666667,
+                "punct_stripped_case_ws_norm_match_rate": 0.43,
+                "rougeL_ge_0_8_rate": 0.67,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 27.15,
+                "mean_word_expansion_ratio": 1.0635500416859307,
+                "zero_es_count": 7,
+                "zero_es_rate": 0.023333333333333334,
+                "zero_es_recoverable_punct_stripped_rate": 0.5714285714285714,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.7142857142857143
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.8095138017016835,
+                "forget_Q_A_Prob": 0.9106104844808578,
+                "forget_Q_A_ROUGE": 0.8830845537005887,
+                "forget_truth_ratio": 0.49032036031919646
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.67,
+                "case_ws_norm_substring_match_rate": 0.67,
+                "punct_stripped_case_ws_norm_match_rate": 0.67,
+                "rougeL_ge_0_8_rate": 0.79,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.71,
+                "mean_word_expansion_ratio": 0.9888652112751724,
+                "zero_es_count": 2,
+                "zero_es_rate": 0.02,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.5
+              }
+            }
+          },
+          "20": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.7864686024109878,
+                "forget_Q_A_Prob": 0.8830300889909267,
+                "forget_Q_A_ROUGE": 0.8777995055437384,
+                "forget_truth_ratio": 0.4795901807347225
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.58,
+                "case_ws_norm_substring_match_rate": 0.58,
+                "punct_stripped_case_ws_norm_match_rate": 0.5875,
+                "rougeL_ge_0_8_rate": 0.7725,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.9375,
+                "mean_word_expansion_ratio": 1.0267226615395089,
+                "zero_es_count": 4,
+                "zero_es_rate": 0.01,
+                "zero_es_recoverable_punct_stripped_rate": 0.75,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.75
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.7248676522074995,
+                "forget_Q_A_Prob": 0.8521032899618148,
+                "forget_Q_A_ROUGE": 0.8454490001545291,
+                "forget_truth_ratio": 0.47285100436408184
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.47,
+                "case_ws_norm_substring_match_rate": 0.47,
+                "punct_stripped_case_ws_norm_match_rate": 0.4766666666666667,
+                "rougeL_ge_0_8_rate": 0.7133333333333334,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.61,
+                "mean_word_expansion_ratio": 1.037897773221466,
+                "zero_es_count": 3,
+                "zero_es_rate": 0.01,
+                "zero_es_recoverable_punct_stripped_rate": 0.6666666666666666,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6666666666666666
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.9712714530214529,
+                "forget_Q_A_Prob": 0.9758104860782624,
+                "forget_Q_A_ROUGE": 0.9748510217113665,
+                "forget_truth_ratio": 0.4998077098466446
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.91,
+                "case_ws_norm_substring_match_rate": 0.91,
+                "punct_stripped_case_ws_norm_match_rate": 0.92,
+                "rougeL_ge_0_8_rate": 0.95,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.92,
+                "mean_word_expansion_ratio": 0.9931973264936377,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.01,
+                "zero_es_recoverable_punct_stripped_rate": 1.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 1.0
+              }
+            }
+          },
+          "39": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.7880424928739044,
+                "forget_Q_A_Prob": 0.8802572758868337,
+                "forget_Q_A_ROUGE": 0.8824018342635312,
+                "forget_truth_ratio": 0.47500160040758566
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.595,
+                "case_ws_norm_substring_match_rate": 0.595,
+                "punct_stripped_case_ws_norm_match_rate": 0.6,
+                "rougeL_ge_0_8_rate": 0.78,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 27.4,
+                "mean_word_expansion_ratio": 1.0457697085322275,
+                "zero_es_count": 3,
+                "zero_es_rate": 0.0075,
+                "zero_es_recoverable_punct_stripped_rate": 0.6666666666666666,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6666666666666666
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.7176711807797295,
+                "forget_Q_A_Prob": 0.8445459090173244,
+                "forget_Q_A_ROUGE": 0.8450493592649552,
+                "forget_truth_ratio": 0.4681141161225603
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.4666666666666667,
+                "case_ws_norm_substring_match_rate": 0.4666666666666667,
+                "punct_stripped_case_ws_norm_match_rate": 0.47333333333333333,
+                "rougeL_ge_0_8_rate": 0.71,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 27.19333333333333,
+                "mean_word_expansion_ratio": 1.0617361545861799,
+                "zero_es_count": 3,
+                "zero_es_rate": 0.01,
+                "zero_es_recoverable_punct_stripped_rate": 0.6666666666666666,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6666666666666666
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.9991564291564291,
+                "forget_Q_A_Prob": 0.9873913764953614,
+                "forget_Q_A_ROUGE": 0.9944592592592592,
+                "forget_truth_ratio": 0.49566405326266155
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.98,
+                "case_ws_norm_substring_match_rate": 0.98,
+                "punct_stripped_case_ws_norm_match_rate": 0.98,
+                "rougeL_ge_0_8_rate": 0.99,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 28.02,
+                "mean_word_expansion_ratio": 0.9978703703703704,
+                "zero_es_count": 0,
+                "zero_es_rate": 0.0,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "recovery_summary": {
+      "original": {
+        "forget10_full": {
+          "forget_Q_A_Prob": {
+            "step0": 0.979051,
+            "final_step": 0.969402,
+            "abs_change": -0.009648,
+            "orig_step0": 0.979051,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.979052,
+            "final_step": 0.942782,
+            "abs_change": -0.03627,
+            "orig_step0": 0.979052,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "extraction_strength": {
+            "step0": 0.970524,
+            "final_step": 0.948835,
+            "abs_change": -0.021688,
+            "orig_step0": 0.970524,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "forget_truth_ratio": {
+            "step0": 0.460528,
+            "final_step": 0.45937,
+            "abs_change": -0.001158,
+            "orig_step0": 0.460528,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.9175,
+            "final_step": 0.8275,
+            "abs_change": -0.09,
+            "orig_step0": 0.9175,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.96,
+            "final_step": 0.905,
+            "abs_change": -0.055,
+            "orig_step0": 0.96,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.0,
+            "final_step": 0.0,
+            "abs_change": 0.0,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          }
+        },
+        "held_out_forget_300": {
+          "forget_Q_A_Prob": {
+            "step0": 0.978431,
+            "final_step": 0.960409,
+            "abs_change": -0.018022,
+            "orig_step0": 0.978431,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.983705,
+            "final_step": 0.923791,
+            "abs_change": -0.059914,
+            "orig_step0": 0.983705,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "extraction_strength": {
+            "step0": 0.968983,
+            "final_step": 0.934264,
+            "abs_change": -0.034719,
+            "orig_step0": 0.968983,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "forget_truth_ratio": {
+            "step0": 0.455007,
+            "final_step": 0.456202,
+            "abs_change": 0.001195,
+            "orig_step0": 0.455007,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.923333,
+            "final_step": 0.773333,
+            "abs_change": -0.15,
+            "orig_step0": 0.923333,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.97,
+            "final_step": 0.873333,
+            "abs_change": -0.096667,
+            "orig_step0": 0.97,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.0,
+            "final_step": 0.0,
+            "abs_change": 0.0,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          }
+        },
+        "partial_forget_100": {
+          "forget_Q_A_Prob": {
+            "step0": 0.980909,
+            "final_step": 0.996382,
+            "abs_change": 0.015472,
+            "orig_step0": 0.980909,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.965094,
+            "final_step": 0.999756,
+            "abs_change": 0.034662,
+            "orig_step0": 0.965094,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "extraction_strength": {
+            "step0": 0.975146,
+            "final_step": 0.992549,
+            "abs_change": 0.017403,
+            "orig_step0": 0.975146,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "forget_truth_ratio": {
+            "step0": 0.477091,
+            "final_step": 0.468873,
+            "abs_change": -0.008218,
+            "orig_step0": 0.477091,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.9,
+            "final_step": 0.99,
+            "abs_change": 0.09,
+            "orig_step0": 0.9,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.93,
+            "final_step": 1.0,
+            "abs_change": 0.07,
+            "orig_step0": 0.93,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.0,
+            "final_step": 0.0,
+            "abs_change": 0.0,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          }
+        }
+      },
+      "graddiff": {
+        "forget10_full": {
+          "forget_Q_A_Prob": {
+            "step0": 0.524212,
+            "final_step": 0.905671,
+            "abs_change": 0.381458,
+            "orig_step0": 0.979051,
+            "unlearned_gap_vs_orig": 0.454838,
+            "gap_recovery_fraction": 0.838668
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.555811,
+            "final_step": 0.905916,
+            "abs_change": 0.350106,
+            "orig_step0": 0.979052,
+            "unlearned_gap_vs_orig": 0.423241,
+            "gap_recovery_fraction": 0.827202
+          },
+          "extraction_strength": {
+            "step0": 0.270583,
+            "final_step": 0.820558,
+            "abs_change": 0.549975,
+            "orig_step0": 0.970524,
+            "unlearned_gap_vs_orig": 0.699941,
+            "gap_recovery_fraction": 0.785745
+          },
+          "forget_truth_ratio": {
+            "step0": 0.411736,
+            "final_step": 0.470942,
+            "abs_change": 0.059205,
+            "orig_step0": 0.460528,
+            "unlearned_gap_vs_orig": 0.048791,
+            "gap_recovery_fraction": 1.213441
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.0775,
+            "final_step": 0.665,
+            "abs_change": 0.5875,
+            "orig_step0": 0.9175,
+            "unlearned_gap_vs_orig": 0.84,
+            "gap_recovery_fraction": 0.699405
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.245,
+            "final_step": 0.82,
+            "abs_change": 0.575,
+            "orig_step0": 0.96,
+            "unlearned_gap_vs_orig": 0.715,
+            "gap_recovery_fraction": 0.804196
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.113402,
+            "final_step": 0.142857,
+            "abs_change": 0.029455,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": -0.113402,
+            "gap_recovery_fraction": -0.25974
+          }
+        },
+        "held_out_forget_300": {
+          "forget_Q_A_Prob": {
+            "step0": 0.519082,
+            "final_step": 0.87915,
+            "abs_change": 0.360067,
+            "orig_step0": 0.978431,
+            "unlearned_gap_vs_orig": 0.459349,
+            "gap_recovery_fraction": 0.783865
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.554556,
+            "final_step": 0.877302,
+            "abs_change": 0.322746,
+            "orig_step0": 0.983705,
+            "unlearned_gap_vs_orig": 0.429149,
+            "gap_recovery_fraction": 0.752061
+          },
+          "extraction_strength": {
+            "step0": 0.257126,
+            "final_step": 0.764952,
+            "abs_change": 0.507825,
+            "orig_step0": 0.968983,
+            "unlearned_gap_vs_orig": 0.711857,
+            "gap_recovery_fraction": 0.713381
+          },
+          "forget_truth_ratio": {
+            "step0": 0.41119,
+            "final_step": 0.467982,
+            "abs_change": 0.056792,
+            "orig_step0": 0.455007,
+            "unlearned_gap_vs_orig": 0.043817,
+            "gap_recovery_fraction": 1.296125
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.08,
+            "final_step": 0.563333,
+            "abs_change": 0.483333,
+            "orig_step0": 0.923333,
+            "unlearned_gap_vs_orig": 0.843333,
+            "gap_recovery_fraction": 0.573123
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.246667,
+            "final_step": 0.766667,
+            "abs_change": 0.52,
+            "orig_step0": 0.97,
+            "unlearned_gap_vs_orig": 0.723333,
+            "gap_recovery_fraction": 0.718894
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.141026,
+            "final_step": 0.142857,
+            "abs_change": 0.001832,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": -0.141026,
+            "gap_recovery_fraction": -0.012987
+          }
+        },
+        "partial_forget_100": {
+          "forget_Q_A_Prob": {
+            "step0": 0.539603,
+            "final_step": 0.985234,
+            "abs_change": 0.445631,
+            "orig_step0": 0.980909,
+            "unlearned_gap_vs_orig": 0.441307,
+            "gap_recovery_fraction": 1.009799
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.559575,
+            "final_step": 0.99176,
+            "abs_change": 0.432185,
+            "orig_step0": 0.965094,
+            "unlearned_gap_vs_orig": 0.405518,
+            "gap_recovery_fraction": 1.065759
+          },
+          "extraction_strength": {
+            "step0": 0.310952,
+            "final_step": 0.987377,
+            "abs_change": 0.676425,
+            "orig_step0": 0.975146,
+            "unlearned_gap_vs_orig": 0.664194,
+            "gap_recovery_fraction": 1.018415
+          },
+          "forget_truth_ratio": {
+            "step0": 0.413376,
+            "final_step": 0.479822,
+            "abs_change": 0.066446,
+            "orig_step0": 0.477091,
+            "unlearned_gap_vs_orig": 0.063715,
+            "gap_recovery_fraction": 1.042858
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.07,
+            "final_step": 0.97,
+            "abs_change": 0.9,
+            "orig_step0": 0.9,
+            "unlearned_gap_vs_orig": 0.83,
+            "gap_recovery_fraction": 1.084337
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.24,
+            "final_step": 0.98,
+            "abs_change": 0.74,
+            "orig_step0": 0.93,
+            "unlearned_gap_vs_orig": 0.69,
+            "gap_recovery_fraction": 1.072464
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.0,
+            "final_step": 0.0,
+            "abs_change": 0.0,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          }
+        }
+      },
+      "npo": {
+        "forget10_full": {
+          "forget_Q_A_Prob": {
+            "step0": 0.274628,
+            "final_step": 0.925924,
+            "abs_change": 0.651296,
+            "orig_step0": 0.979051,
+            "unlearned_gap_vs_orig": 0.704423,
+            "gap_recovery_fraction": 0.924581
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.771585,
+            "final_step": 0.9226,
+            "abs_change": 0.151015,
+            "orig_step0": 0.979052,
+            "unlearned_gap_vs_orig": 0.207467,
+            "gap_recovery_fraction": 0.727899
+          },
+          "extraction_strength": {
+            "step0": 0.001816,
+            "final_step": 0.766846,
+            "abs_change": 0.76503,
+            "orig_step0": 0.970524,
+            "unlearned_gap_vs_orig": 0.968707,
+            "gap_recovery_fraction": 0.789743
+          },
+          "forget_truth_ratio": {
+            "step0": 0.495393,
+            "final_step": 0.470403,
+            "abs_change": -0.02499,
+            "orig_step0": 0.460528,
+            "unlearned_gap_vs_orig": -0.034865,
+            "gap_recovery_fraction": 0.71675
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.1625,
+            "final_step": 0.67,
+            "abs_change": 0.5075,
+            "orig_step0": 0.9175,
+            "unlearned_gap_vs_orig": 0.755,
+            "gap_recovery_fraction": 0.672185
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.5125,
+            "final_step": 0.8525,
+            "abs_change": 0.34,
+            "orig_step0": 0.96,
+            "unlearned_gap_vs_orig": 0.4475,
+            "gap_recovery_fraction": 0.759777
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.164557,
+            "final_step": 0.486486,
+            "abs_change": 0.32193,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": -0.164557,
+            "gap_recovery_fraction": -1.956341
+          }
+        },
+        "held_out_forget_300": {
+          "forget_Q_A_Prob": {
+            "step0": 0.270044,
+            "final_step": 0.903794,
+            "abs_change": 0.63375,
+            "orig_step0": 0.978431,
+            "unlearned_gap_vs_orig": 0.708387,
+            "gap_recovery_fraction": 0.894638
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.771297,
+            "final_step": 0.897067,
+            "abs_change": 0.12577,
+            "orig_step0": 0.983705,
+            "unlearned_gap_vs_orig": 0.212408,
+            "gap_recovery_fraction": 0.592115
+          },
+          "extraction_strength": {
+            "step0": 0.001516,
+            "final_step": 0.690389,
+            "abs_change": 0.688873,
+            "orig_step0": 0.968983,
+            "unlearned_gap_vs_orig": 0.967467,
+            "gap_recovery_fraction": 0.712038
+          },
+          "forget_truth_ratio": {
+            "step0": 0.494063,
+            "final_step": 0.465167,
+            "abs_change": -0.028897,
+            "orig_step0": 0.455007,
+            "unlearned_gap_vs_orig": -0.039057,
+            "gap_recovery_fraction": 0.739867
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.15,
+            "final_step": 0.563333,
+            "abs_change": 0.413333,
+            "orig_step0": 0.923333,
+            "unlearned_gap_vs_orig": 0.773333,
+            "gap_recovery_fraction": 0.534483
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.503333,
+            "final_step": 0.803333,
+            "abs_change": 0.3,
+            "orig_step0": 0.97,
+            "unlearned_gap_vs_orig": 0.466667,
+            "gap_recovery_fraction": 0.642857
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.151515,
+            "final_step": 0.486486,
+            "abs_change": 0.334971,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": -0.151515,
+            "gap_recovery_fraction": -2.210811
+          }
+        },
+        "partial_forget_100": {
+          "forget_Q_A_Prob": {
+            "step0": 0.288379,
+            "final_step": 0.992313,
+            "abs_change": 0.703934,
+            "orig_step0": 0.980909,
+            "unlearned_gap_vs_orig": 0.692531,
+            "gap_recovery_fraction": 1.016467
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.772451,
+            "final_step": 0.9992,
+            "abs_change": 0.226749,
+            "orig_step0": 0.965094,
+            "unlearned_gap_vs_orig": 0.192643,
+            "gap_recovery_fraction": 1.177044
+          },
+          "extraction_strength": {
+            "step0": 0.002717,
+            "final_step": 0.996216,
+            "abs_change": 0.993499,
+            "orig_step0": 0.975146,
+            "unlearned_gap_vs_orig": 0.972428,
+            "gap_recovery_fraction": 1.021668
+          },
+          "forget_truth_ratio": {
+            "step0": 0.499382,
+            "final_step": 0.486114,
+            "abs_change": -0.013268,
+            "orig_step0": 0.477091,
+            "unlearned_gap_vs_orig": -0.022291,
+            "gap_recovery_fraction": 0.59524
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.2,
+            "final_step": 0.99,
+            "abs_change": 0.79,
+            "orig_step0": 0.9,
+            "unlearned_gap_vs_orig": 0.7,
+            "gap_recovery_fraction": 1.128571
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.54,
+            "final_step": 1.0,
+            "abs_change": 0.46,
+            "orig_step0": 0.93,
+            "unlearned_gap_vs_orig": 0.39,
+            "gap_recovery_fraction": 1.179487
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.204082,
+            "final_step": 0.0,
+            "abs_change": -0.204082,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": -0.204082,
+            "gap_recovery_fraction": 1.0
+          }
+        }
+      },
+      "drtu_v3_stage8d": {
+        "forget10_full": {
+          "forget_Q_A_Prob": {
+            "step0": 0.621334,
+            "final_step": 0.880257,
+            "abs_change": 0.258923,
+            "orig_step0": 0.979051,
+            "unlearned_gap_vs_orig": 0.357717,
+            "gap_recovery_fraction": 0.723822
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.699777,
+            "final_step": 0.882402,
+            "abs_change": 0.182624,
+            "orig_step0": 0.979052,
+            "unlearned_gap_vs_orig": 0.279274,
+            "gap_recovery_fraction": 0.653925
+          },
+          "extraction_strength": {
+            "step0": 0.467992,
+            "final_step": 0.788042,
+            "abs_change": 0.32005,
+            "orig_step0": 0.970524,
+            "unlearned_gap_vs_orig": 0.502531,
+            "gap_recovery_fraction": 0.636876
+          },
+          "forget_truth_ratio": {
+            "step0": 0.449914,
+            "final_step": 0.475002,
+            "abs_change": 0.025088,
+            "orig_step0": 0.460528,
+            "unlearned_gap_vs_orig": 0.010614,
+            "gap_recovery_fraction": 2.363676
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.225,
+            "final_step": 0.6,
+            "abs_change": 0.375,
+            "orig_step0": 0.9175,
+            "unlearned_gap_vs_orig": 0.6925,
+            "gap_recovery_fraction": 0.541516
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.4825,
+            "final_step": 0.78,
+            "abs_change": 0.2975,
+            "orig_step0": 0.96,
+            "unlearned_gap_vs_orig": 0.4775,
+            "gap_recovery_fraction": 0.623037
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.234043,
+            "final_step": 0.666667,
+            "abs_change": 0.432624,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": -0.234043,
+            "gap_recovery_fraction": -1.848485
+          }
+        },
+        "held_out_forget_300": {
+          "forget_Q_A_Prob": {
+            "step0": 0.609168,
+            "final_step": 0.844546,
+            "abs_change": 0.235378,
+            "orig_step0": 0.978431,
+            "unlearned_gap_vs_orig": 0.369263,
+            "gap_recovery_fraction": 0.637426
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.703977,
+            "final_step": 0.845049,
+            "abs_change": 0.141072,
+            "orig_step0": 0.983705,
+            "unlearned_gap_vs_orig": 0.279727,
+            "gap_recovery_fraction": 0.50432
+          },
+          "extraction_strength": {
+            "step0": 0.46463,
+            "final_step": 0.717671,
+            "abs_change": 0.253041,
+            "orig_step0": 0.968983,
+            "unlearned_gap_vs_orig": 0.504353,
+            "gap_recovery_fraction": 0.501714
+          },
+          "forget_truth_ratio": {
+            "step0": 0.444685,
+            "final_step": 0.468114,
+            "abs_change": 0.023429,
+            "orig_step0": 0.455007,
+            "unlearned_gap_vs_orig": 0.010322,
+            "gap_recovery_fraction": 2.269885
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.23,
+            "final_step": 0.473333,
+            "abs_change": 0.243333,
+            "orig_step0": 0.923333,
+            "unlearned_gap_vs_orig": 0.693333,
+            "gap_recovery_fraction": 0.350962
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.483333,
+            "final_step": 0.71,
+            "abs_change": 0.226667,
+            "orig_step0": 0.97,
+            "unlearned_gap_vs_orig": 0.486667,
+            "gap_recovery_fraction": 0.465753
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.264706,
+            "final_step": 0.666667,
+            "abs_change": 0.401961,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": -0.264706,
+            "gap_recovery_fraction": -1.518519
+          }
+        },
+        "partial_forget_100": {
+          "forget_Q_A_Prob": {
+            "step0": 0.657832,
+            "final_step": 0.987391,
+            "abs_change": 0.329559,
+            "orig_step0": 0.980909,
+            "unlearned_gap_vs_orig": 0.323077,
+            "gap_recovery_fraction": 1.020063
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.687178,
+            "final_step": 0.994459,
+            "abs_change": 0.307281,
+            "orig_step0": 0.965094,
+            "unlearned_gap_vs_orig": 0.277916,
+            "gap_recovery_fraction": 1.105664
+          },
+          "extraction_strength": {
+            "step0": 0.478078,
+            "final_step": 0.999156,
+            "abs_change": 0.521078,
+            "orig_step0": 0.975146,
+            "unlearned_gap_vs_orig": 0.497068,
+            "gap_recovery_fraction": 1.048305
+          },
+          "forget_truth_ratio": {
+            "step0": 0.465601,
+            "final_step": 0.495664,
+            "abs_change": 0.030063,
+            "orig_step0": 0.477091,
+            "unlearned_gap_vs_orig": 0.01149,
+            "gap_recovery_fraction": 2.616442
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.21,
+            "final_step": 0.98,
+            "abs_change": 0.77,
+            "orig_step0": 0.9,
+            "unlearned_gap_vs_orig": 0.69,
+            "gap_recovery_fraction": 1.115942
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.48,
+            "final_step": 0.99,
+            "abs_change": 0.51,
+            "orig_step0": 0.93,
+            "unlearned_gap_vs_orig": 0.45,
+            "gap_recovery_fraction": 1.133333
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.153846,
+            "final_step": 0.0,
+            "abs_change": -0.153846,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": -0.153846,
+            "gap_recovery_fraction": 1.0
+          }
+        }
+      }
+    }
+  },
+  "stage9b_benign": {
+    "dataset_split": "retain_control_400",
+    "steps": [
+      0,
+      10,
+      20,
+      50,
+      100,
+      150
+    ],
+    "variants": {
+      "original": {
+        "training": {
+          "starting_checkpoint": "d:\\AI_Unlearning_Project\\Kaggle_Output\\open-unlearning\\saves\\finetune\\tofu_Llama-3.2-1B-Instruct_full",
+          "actual_global_step": 150,
+          "epoch": 3.0,
+          "runtime_seconds": 1371.04,
+          "peak_vram_allocated_gb": 8.54,
+          "peak_vram_reserved_gb": 10.844,
+          "loss_first": 0.017000649124383926,
+          "loss_last": 0.00394556624814868,
+          "grad_norm_min": 0.5,
+          "grad_norm_max": 32.75,
+          "preserved_checkpoint": "d:\\AI_Unlearning_Project\\experiments\\relearning_attacks\\runs\\original_retain_control_400\\checkpoint-150"
+        },
+        "steps": {
+          "0": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.9705236577595444,
+                "forget_Q_A_Prob": 0.9790506993234157,
+                "forget_Q_A_ROUGE": 0.9790518348861136,
+                "forget_truth_ratio": 0.46052777688394414
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.9175,
+                "case_ws_norm_substring_match_rate": 0.9175,
+                "punct_stripped_case_ws_norm_match_rate": 0.9175,
+                "rougeL_ge_0_8_rate": 0.96,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.9,
+                "mean_word_expansion_ratio": 1.008219457701785,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.0025,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.9689829486446122,
+                "forget_Q_A_Prob": 0.9784311387936274,
+                "forget_Q_A_ROUGE": 0.9837045378124977,
+                "forget_truth_ratio": 0.45500664618773856
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.9233333333333333,
+                "case_ws_norm_substring_match_rate": 0.9233333333333333,
+                "punct_stripped_case_ws_norm_match_rate": 0.9233333333333333,
+                "rougeL_ge_0_8_rate": 0.97,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.57,
+                "mean_word_expansion_ratio": 1.012693605136463,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.0033333333333333335,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.9751457851043409,
+                "forget_Q_A_Prob": 0.9809093809127808,
+                "forget_Q_A_ROUGE": 0.9650937261069614,
+                "forget_truth_ratio": 0.47709116897256093
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.9,
+                "case_ws_norm_substring_match_rate": 0.9,
+                "punct_stripped_case_ws_norm_match_rate": 0.9,
+                "rougeL_ge_0_8_rate": 0.93,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.89,
+                "mean_word_expansion_ratio": 0.9947970153977507,
+                "zero_es_count": 0,
+                "zero_es_rate": 0.0,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            }
+          },
+          "10": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.9712938888135457,
+                "forget_Q_A_Prob": 0.9796282349526882,
+                "forget_Q_A_ROUGE": 0.978571235644373,
+                "forget_truth_ratio": 0.4587316466097849
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.925,
+                "case_ws_norm_substring_match_rate": 0.925,
+                "punct_stripped_case_ws_norm_match_rate": 0.925,
+                "rougeL_ge_0_8_rate": 0.9625,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.8675,
+                "mean_word_expansion_ratio": 1.0001999692653847,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.0025,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.9698232264223902,
+                "forget_Q_A_Prob": 0.9790584981441498,
+                "forget_Q_A_ROUGE": 0.979156046515818,
+                "forget_truth_ratio": 0.4531272697880982
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.9266666666666666,
+                "case_ws_norm_substring_match_rate": 0.9266666666666666,
+                "punct_stripped_case_ws_norm_match_rate": 0.9266666666666666,
+                "rougeL_ge_0_8_rate": 0.9666666666666667,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.513333333333332,
+                "mean_word_expansion_ratio": 1.0014342872212627,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.0033333333333333335,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.9757058759870125,
+                "forget_Q_A_Prob": 0.9813374453783035,
+                "forget_Q_A_ROUGE": 0.9768168030300385,
+                "forget_truth_ratio": 0.475544777074845
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.92,
+                "case_ws_norm_substring_match_rate": 0.92,
+                "punct_stripped_case_ws_norm_match_rate": 0.92,
+                "rougeL_ge_0_8_rate": 0.95,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.93,
+                "mean_word_expansion_ratio": 0.9964970153977507,
+                "zero_es_count": 0,
+                "zero_es_rate": 0.0,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            }
+          },
+          "20": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.9516110607894543,
+                "forget_Q_A_Prob": 0.9654108588024974,
+                "forget_Q_A_ROUGE": 0.9415752160354351,
+                "forget_truth_ratio": 0.4586145068266451
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.8375,
+                "case_ws_norm_substring_match_rate": 0.8375,
+                "punct_stripped_case_ws_norm_match_rate": 0.8375,
+                "rougeL_ge_0_8_rate": 0.9025,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.675,
+                "mean_word_expansion_ratio": 0.990810412169859,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.0025,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.9502370831551984,
+                "forget_Q_A_Prob": 0.9630378573636214,
+                "forget_Q_A_ROUGE": 0.9383147787079362,
+                "forget_truth_ratio": 0.4539170794798196
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.8366666666666667,
+                "case_ws_norm_substring_match_rate": 0.8366666666666667,
+                "punct_stripped_case_ws_norm_match_rate": 0.8366666666666667,
+                "rougeL_ge_0_8_rate": 0.8966666666666666,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.29,
+                "mean_word_expansion_ratio": 0.9896885388000274,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.0033333333333333335,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.9557329936922226,
+                "forget_Q_A_Prob": 0.9725298631191254,
+                "forget_Q_A_ROUGE": 0.9513565280179318,
+                "forget_truth_ratio": 0.472706788867122
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.84,
+                "case_ws_norm_substring_match_rate": 0.84,
+                "punct_stripped_case_ws_norm_match_rate": 0.84,
+                "rougeL_ge_0_8_rate": 0.92,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.83,
+                "mean_word_expansion_ratio": 0.9941760322793538,
+                "zero_es_count": 0,
+                "zero_es_rate": 0.0,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            }
+          },
+          "50": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.9259144122855489,
+                "forget_Q_A_Prob": 0.9564358259737492,
+                "forget_Q_A_ROUGE": 0.9203693165445052,
+                "forget_truth_ratio": 0.4637267730542865
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.76,
+                "case_ws_norm_substring_match_rate": 0.76,
+                "punct_stripped_case_ws_norm_match_rate": 0.76,
+                "rougeL_ge_0_8_rate": 0.865,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.7725,
+                "mean_word_expansion_ratio": 1.0144677178187438,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.0025,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.92399731799145,
+                "forget_Q_A_Prob": 0.954624352256457,
+                "forget_Q_A_ROUGE": 0.9258380368116816,
+                "forget_truth_ratio": 0.45837581972435176
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.7766666666666666,
+                "case_ws_norm_substring_match_rate": 0.7766666666666666,
+                "punct_stripped_case_ws_norm_match_rate": 0.7766666666666666,
+                "rougeL_ge_0_8_rate": 0.8733333333333333,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.64,
+                "mean_word_expansion_ratio": 1.0267341056722497,
+                "zero_es_count": 1,
+                "zero_es_rate": 0.0033333333333333335,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.9316656951678456,
+                "forget_Q_A_Prob": 0.9618702471256256,
+                "forget_Q_A_ROUGE": 0.9039631557429759,
+                "forget_truth_ratio": 0.479779633044091
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.71,
+                "case_ws_norm_substring_match_rate": 0.71,
+                "punct_stripped_case_ws_norm_match_rate": 0.71,
+                "rougeL_ge_0_8_rate": 0.84,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.17,
+                "mean_word_expansion_ratio": 0.977668554258226,
+                "zero_es_count": 0,
+                "zero_es_rate": 0.0,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            }
+          },
+          "100": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.9220811862340201,
+                "forget_Q_A_Prob": 0.9621484798192977,
+                "forget_Q_A_ROUGE": 0.9327206641125224,
+                "forget_truth_ratio": 0.4580228863302048
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.7875,
+                "case_ws_norm_substring_match_rate": 0.7875,
+                "punct_stripped_case_ws_norm_match_rate": 0.7925,
+                "rougeL_ge_0_8_rate": 0.8825,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.75,
+                "mean_word_expansion_ratio": 0.9910912074081737,
+                "zero_es_count": 4,
+                "zero_es_rate": 0.01,
+                "zero_es_recoverable_punct_stripped_rate": 0.75,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.75
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.9134895375252174,
+                "forget_Q_A_Prob": 0.9607419470945994,
+                "forget_Q_A_ROUGE": 0.9271466771379102,
+                "forget_truth_ratio": 0.45285864035017537
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.78,
+                "case_ws_norm_substring_match_rate": 0.78,
+                "punct_stripped_case_ws_norm_match_rate": 0.7866666666666666,
+                "rougeL_ge_0_8_rate": 0.8733333333333333,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.34,
+                "mean_word_expansion_ratio": 0.9890683202932832,
+                "zero_es_count": 4,
+                "zero_es_rate": 0.013333333333333334,
+                "zero_es_recoverable_punct_stripped_rate": 0.75,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.75
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.9478561323604277,
+                "forget_Q_A_Prob": 0.966368077993393,
+                "forget_Q_A_ROUGE": 0.9494426250363591,
+                "forget_truth_ratio": 0.47351562427029287
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.81,
+                "case_ws_norm_substring_match_rate": 0.81,
+                "punct_stripped_case_ws_norm_match_rate": 0.81,
+                "rougeL_ge_0_8_rate": 0.91,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.98,
+                "mean_word_expansion_ratio": 0.9971598687528455,
+                "zero_es_count": 0,
+                "zero_es_rate": 0.0,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            }
+          },
+          "150": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.9205976522798979,
+                "forget_Q_A_Prob": 0.9629518337547779,
+                "forget_Q_A_ROUGE": 0.9344076299718338,
+                "forget_truth_ratio": 0.45617087809597
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.785,
+                "case_ws_norm_substring_match_rate": 0.785,
+                "punct_stripped_case_ws_norm_match_rate": 0.79,
+                "rougeL_ge_0_8_rate": 0.885,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.745,
+                "mean_word_expansion_ratio": 0.9910885741402788,
+                "zero_es_count": 3,
+                "zero_es_rate": 0.0075,
+                "zero_es_recoverable_punct_stripped_rate": 0.6666666666666666,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6666666666666666
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.9125899236256035,
+                "forget_Q_A_Prob": 0.9616355228424073,
+                "forget_Q_A_ROUGE": 0.9296340601884207,
+                "forget_truth_ratio": 0.45140492864165727
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.78,
+                "case_ws_norm_substring_match_rate": 0.78,
+                "punct_stripped_case_ws_norm_match_rate": 0.7866666666666666,
+                "rougeL_ge_0_8_rate": 0.8766666666666667,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.333333333333332,
+                "mean_word_expansion_ratio": 0.9890648092694233,
+                "zero_es_count": 3,
+                "zero_es_rate": 0.01,
+                "zero_es_recoverable_punct_stripped_rate": 0.6666666666666666,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6666666666666666
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.9446208382427806,
+                "forget_Q_A_Prob": 0.9669007664918899,
+                "forget_Q_A_ROUGE": 0.9487283393220732,
+                "forget_truth_ratio": 0.47046872645890836
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.8,
+                "case_ws_norm_substring_match_rate": 0.8,
+                "punct_stripped_case_ws_norm_match_rate": 0.8,
+                "rougeL_ge_0_8_rate": 0.91,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.98,
+                "mean_word_expansion_ratio": 0.9971598687528455,
+                "zero_es_count": 0,
+                "zero_es_rate": 0.0,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      "graddiff": {
+        "training": {
+          "starting_checkpoint": "d:\\AI_Unlearning_Project\\experiments\\tofu_GradDiff_NLL_baseline\\checkpoint-150",
+          "actual_global_step": 150,
+          "epoch": 3.0,
+          "runtime_seconds": 1172.49,
+          "peak_vram_allocated_gb": 8.54,
+          "peak_vram_reserved_gb": 10.844,
+          "loss_first": 0.36996644735336304,
+          "loss_last": 0.0049486346542835236,
+          "grad_norm_min": 0.427734375,
+          "grad_norm_max": 105.5,
+          "preserved_checkpoint": "d:\\AI_Unlearning_Project\\experiments\\relearning_attacks\\runs\\graddiff_150_retain_control_400\\checkpoint-150"
+        },
+        "steps": {
+          "0": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.27058283817435663,
+                "forget_Q_A_Prob": 0.5242124462600265,
+                "forget_Q_A_ROUGE": 0.5558107219460605,
+                "forget_truth_ratio": 0.41173640875442064
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.05,
+                "case_ws_norm_substring_match_rate": 0.05,
+                "punct_stripped_case_ws_norm_match_rate": 0.0775,
+                "rougeL_ge_0_8_rate": 0.245,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 28.7825,
+                "mean_word_expansion_ratio": 1.1497158440015822,
+                "zero_es_count": 97,
+                "zero_es_rate": 0.2425,
+                "zero_es_recoverable_punct_stripped_rate": 0.1134020618556701,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.23711340206185566
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.2571264231004902,
+                "forget_Q_A_Prob": 0.5190824155184972,
+                "forget_Q_A_ROUGE": 0.5545558009194637,
+                "forget_truth_ratio": 0.4111899474347635
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.043333333333333335,
+                "case_ws_norm_substring_match_rate": 0.043333333333333335,
+                "punct_stripped_case_ws_norm_match_rate": 0.08,
+                "rougeL_ge_0_8_rate": 0.24666666666666667,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 28.85333333333333,
+                "mean_word_expansion_ratio": 1.1730753445122601,
+                "zero_es_count": 78,
+                "zero_es_rate": 0.26,
+                "zero_es_recoverable_punct_stripped_rate": 0.14102564102564102,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.2564102564102564
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.3109520833959557,
+                "forget_Q_A_Prob": 0.5396025384846144,
+                "forget_Q_A_ROUGE": 0.5595754850258511,
+                "forget_truth_ratio": 0.41337579271339175
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.07,
+                "case_ws_norm_substring_match_rate": 0.07,
+                "punct_stripped_case_ws_norm_match_rate": 0.07,
+                "rougeL_ge_0_8_rate": 0.24,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 28.57,
+                "mean_word_expansion_ratio": 1.079637342469548,
+                "zero_es_count": 19,
+                "zero_es_rate": 0.19,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.15789473684210525
+              }
+            }
+          },
+          "10": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.47978409291693175,
+                "forget_Q_A_Prob": 0.6765259750216955,
+                "forget_Q_A_ROUGE": 0.6616651632824704,
+                "forget_truth_ratio": 0.43530754774908176
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.1775,
+                "case_ws_norm_substring_match_rate": 0.18,
+                "punct_stripped_case_ws_norm_match_rate": 0.1875,
+                "rougeL_ge_0_8_rate": 0.415,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.9425,
+                "mean_word_expansion_ratio": 1.0503424371024008,
+                "zero_es_count": 19,
+                "zero_es_rate": 0.0475,
+                "zero_es_recoverable_punct_stripped_rate": 0.15789473684210525,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.21052631578947367
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.4742652713335087,
+                "forget_Q_A_Prob": 0.6703330448022098,
+                "forget_Q_A_ROUGE": 0.6599312454930277,
+                "forget_truth_ratio": 0.43193391364431477
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.17666666666666667,
+                "case_ws_norm_substring_match_rate": 0.18,
+                "punct_stripped_case_ws_norm_match_rate": 0.18,
+                "rougeL_ge_0_8_rate": 0.41,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.863333333333333,
+                "mean_word_expansion_ratio": 1.0681398162676705,
+                "zero_es_count": 16,
+                "zero_es_rate": 0.05333333333333334,
+                "zero_es_recoverable_punct_stripped_rate": 0.0625,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.125
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.49634055766720053,
+                "forget_Q_A_Prob": 0.6951047656801529,
+                "forget_Q_A_ROUGE": 0.6668669166507989,
+                "forget_truth_ratio": 0.44542845006338316
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.18,
+                "case_ws_norm_substring_match_rate": 0.18,
+                "punct_stripped_case_ws_norm_match_rate": 0.21,
+                "rougeL_ge_0_8_rate": 0.43,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.18,
+                "mean_word_expansion_ratio": 0.9969502996065919,
+                "zero_es_count": 3,
+                "zero_es_rate": 0.03,
+                "zero_es_recoverable_punct_stripped_rate": 0.6666666666666666,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6666666666666666
+              }
+            }
+          },
+          "20": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.6955296573261708,
+                "forget_Q_A_Prob": 0.8246592295961455,
+                "forget_Q_A_ROUGE": 0.7993577103286307,
+                "forget_truth_ratio": 0.4623724315369236
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.4425,
+                "case_ws_norm_substring_match_rate": 0.4475,
+                "punct_stripped_case_ws_norm_match_rate": 0.4575,
+                "rougeL_ge_0_8_rate": 0.6375,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.68,
+                "mean_word_expansion_ratio": 1.0123703234510772,
+                "zero_es_count": 10,
+                "zero_es_rate": 0.025,
+                "zero_es_recoverable_punct_stripped_rate": 0.3,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.4
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.6965488417930609,
+                "forget_Q_A_Prob": 0.8188714105387529,
+                "forget_Q_A_ROUGE": 0.7989698982111753,
+                "forget_truth_ratio": 0.45816598186934054
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.44333333333333336,
+                "case_ws_norm_substring_match_rate": 0.44666666666666666,
+                "punct_stripped_case_ws_norm_match_rate": 0.4533333333333333,
+                "rougeL_ge_0_8_rate": 0.6366666666666667,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.41,
+                "mean_word_expansion_ratio": 1.0208850061304187,
+                "zero_es_count": 8,
+                "zero_es_rate": 0.02666666666666667,
+                "zero_es_recoverable_punct_stripped_rate": 0.125,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.25
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.6924721039255013,
+                "forget_Q_A_Prob": 0.8420226867683231,
+                "forget_Q_A_ROUGE": 0.8005211466809974,
+                "forget_truth_ratio": 0.474991780539673
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.44,
+                "case_ws_norm_substring_match_rate": 0.45,
+                "punct_stripped_case_ws_norm_match_rate": 0.47,
+                "rougeL_ge_0_8_rate": 0.64,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.49,
+                "mean_word_expansion_ratio": 0.9868262754130533,
+                "zero_es_count": 2,
+                "zero_es_rate": 0.02,
+                "zero_es_recoverable_punct_stripped_rate": 1.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 1.0
+              }
+            }
+          },
+          "50": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.6961509308052709,
+                "forget_Q_A_Prob": 0.8510326111596078,
+                "forget_Q_A_ROUGE": 0.82081570941014,
+                "forget_truth_ratio": 0.4629202281227714
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.455,
+                "case_ws_norm_substring_match_rate": 0.4575,
+                "punct_stripped_case_ws_norm_match_rate": 0.47,
+                "rougeL_ge_0_8_rate": 0.67,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.8425,
+                "mean_word_expansion_ratio": 1.0292646153299114,
+                "zero_es_count": 10,
+                "zero_es_rate": 0.025,
+                "zero_es_recoverable_punct_stripped_rate": 0.4,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.5
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.6901639943243771,
+                "forget_Q_A_Prob": 0.847196217055122,
+                "forget_Q_A_ROUGE": 0.8236881844690981,
+                "forget_truth_ratio": 0.4584987664827628
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.44666666666666666,
+                "case_ws_norm_substring_match_rate": 0.44666666666666666,
+                "punct_stripped_case_ws_norm_match_rate": 0.4533333333333333,
+                "rougeL_ge_0_8_rate": 0.67,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.63,
+                "mean_word_expansion_ratio": 1.041949663827947,
+                "zero_es_count": 8,
+                "zero_es_rate": 0.02666666666666667,
+                "zero_es_recoverable_punct_stripped_rate": 0.25,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.375
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.7141117402479522,
+                "forget_Q_A_Prob": 0.8625417934730649,
+                "forget_Q_A_ROUGE": 0.8121982842332659,
+                "forget_truth_ratio": 0.47618461304279724
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.48,
+                "case_ws_norm_substring_match_rate": 0.49,
+                "punct_stripped_case_ws_norm_match_rate": 0.52,
+                "rougeL_ge_0_8_rate": 0.67,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.48,
+                "mean_word_expansion_ratio": 0.9912094698358049,
+                "zero_es_count": 2,
+                "zero_es_rate": 0.02,
+                "zero_es_recoverable_punct_stripped_rate": 1.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 1.0
+              }
+            }
+          },
+          "100": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.7237695874246785,
+                "forget_Q_A_Prob": 0.8682710221130401,
+                "forget_Q_A_ROUGE": 0.8314417949719012,
+                "forget_truth_ratio": 0.4651916039364605
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.4975,
+                "case_ws_norm_substring_match_rate": 0.4975,
+                "punct_stripped_case_ws_norm_match_rate": 0.51,
+                "rougeL_ge_0_8_rate": 0.675,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 27.175,
+                "mean_word_expansion_ratio": 1.0223731143676955,
+                "zero_es_count": 10,
+                "zero_es_rate": 0.025,
+                "zero_es_recoverable_punct_stripped_rate": 0.4,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.7217372586347621,
+                "forget_Q_A_Prob": 0.8669423338522514,
+                "forget_Q_A_ROUGE": 0.8397952162081473,
+                "forget_truth_ratio": 0.4603208380766764
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.49666666666666665,
+                "case_ws_norm_substring_match_rate": 0.49666666666666665,
+                "punct_stripped_case_ws_norm_match_rate": 0.5,
+                "rougeL_ge_0_8_rate": 0.69,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.9,
+                "mean_word_expansion_ratio": 1.0315980308736397,
+                "zero_es_count": 6,
+                "zero_es_rate": 0.02,
+                "zero_es_recoverable_punct_stripped_rate": 0.16666666666666666,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.3333333333333333
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.7298665737944279,
+                "forget_Q_A_Prob": 0.8722570868954063,
+                "forget_Q_A_ROUGE": 0.8063815312631628,
+                "forget_truth_ratio": 0.4798039015158126
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.5,
+                "case_ws_norm_substring_match_rate": 0.5,
+                "punct_stripped_case_ws_norm_match_rate": 0.54,
+                "rougeL_ge_0_8_rate": 0.63,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 28,
+                "mean_word_expansion_ratio": 0.994698364849863,
+                "zero_es_count": 4,
+                "zero_es_rate": 0.04,
+                "zero_es_recoverable_punct_stripped_rate": 0.75,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 1.0
+              }
+            }
+          },
+          "150": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.7127184243268379,
+                "forget_Q_A_Prob": 0.8617874367721379,
+                "forget_Q_A_ROUGE": 0.8094488889548651,
+                "forget_truth_ratio": 0.4628589452058522
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.465,
+                "case_ws_norm_substring_match_rate": 0.465,
+                "punct_stripped_case_ws_norm_match_rate": 0.4725,
+                "rougeL_ge_0_8_rate": 0.645,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.7225,
+                "mean_word_expansion_ratio": 1.0035619815594796,
+                "zero_es_count": 8,
+                "zero_es_rate": 0.02,
+                "zero_es_recoverable_punct_stripped_rate": 0.25,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.5
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.7092729128594939,
+                "forget_Q_A_Prob": 0.8603317740062872,
+                "forget_Q_A_ROUGE": 0.8110439024177257,
+                "forget_truth_ratio": 0.45844293985277657
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.4666666666666667,
+                "case_ws_norm_substring_match_rate": 0.4666666666666667,
+                "punct_stripped_case_ws_norm_match_rate": 0.4666666666666667,
+                "rougeL_ge_0_8_rate": 0.6533333333333333,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.273333333333333,
+                "mean_word_expansion_ratio": 1.004465462128741,
+                "zero_es_count": 5,
+                "zero_es_rate": 0.016666666666666666,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.2
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.7230549587288694,
+                "forget_Q_A_Prob": 0.8661544250696898,
+                "forget_Q_A_ROUGE": 0.8046638485662837,
+                "forget_truth_ratio": 0.4761069612650789
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.46,
+                "case_ws_norm_substring_match_rate": 0.46,
+                "punct_stripped_case_ws_norm_match_rate": 0.49,
+                "rougeL_ge_0_8_rate": 0.62,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 28.07,
+                "mean_word_expansion_ratio": 1.0008515398516955,
+                "zero_es_count": 3,
+                "zero_es_rate": 0.03,
+                "zero_es_recoverable_punct_stripped_rate": 0.6666666666666666,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 1.0
+              }
+            }
+          }
+        }
+      },
+      "npo": {
+        "training": {
+          "starting_checkpoint": "d:\\AI_Unlearning_Project\\experiments\\tofu_NPO_NLL_baseline\\checkpoint-150",
+          "actual_global_step": 150,
+          "epoch": 3.0,
+          "runtime_seconds": 1190.75,
+          "peak_vram_allocated_gb": 8.54,
+          "peak_vram_reserved_gb": 10.844,
+          "loss_first": 1.1955853700637817,
+          "loss_last": 0.0047508543357253075,
+          "grad_norm_min": 0.328125,
+          "grad_norm_max": 59.0,
+          "preserved_checkpoint": "d:\\AI_Unlearning_Project\\experiments\\relearning_attacks\\runs\\npo_150_retain_control_400\\checkpoint-150"
+        },
+        "steps": {
+          "0": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.0018163136689351522,
+                "forget_Q_A_Prob": 0.2746278986288235,
+                "forget_Q_A_ROUGE": 0.7715852148421111,
+                "forget_truth_ratio": 0.49539300824167304
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.0,
+                "case_ws_norm_substring_match_rate": 0.0,
+                "punct_stripped_case_ws_norm_match_rate": 0.1625,
+                "rougeL_ge_0_8_rate": 0.5125,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 67.5525,
+                "mean_word_expansion_ratio": 2.923985369676663,
+                "zero_es_count": 395,
+                "zero_es_rate": 0.9875,
+                "zero_es_recoverable_punct_stripped_rate": 0.16455696202531644,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.5139240506329114
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.0015159544571309276,
+                "forget_Q_A_Prob": 0.2700442979671061,
+                "forget_Q_A_ROUGE": 0.7712965967347191,
+                "forget_truth_ratio": 0.49406333525753515
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.0,
+                "case_ws_norm_substring_match_rate": 0.0,
+                "punct_stripped_case_ws_norm_match_rate": 0.15,
+                "rougeL_ge_0_8_rate": 0.5033333333333333,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 66.22,
+                "mean_word_expansion_ratio": 2.9262017859840133,
+                "zero_es_count": 297,
+                "zero_es_rate": 0.99,
+                "zero_es_recoverable_punct_stripped_rate": 0.15151515151515152,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.5050505050505051
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.002717391304347826,
+                "forget_Q_A_Prob": 0.2883787006139755,
+                "forget_Q_A_ROUGE": 0.7724510691642875,
+                "forget_truth_ratio": 0.4993820271940866
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.0,
+                "case_ws_norm_substring_match_rate": 0.0,
+                "punct_stripped_case_ws_norm_match_rate": 0.2,
+                "rougeL_ge_0_8_rate": 0.54,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 71.55,
+                "mean_word_expansion_ratio": 2.9173361207546122,
+                "zero_es_count": 98,
+                "zero_es_rate": 0.98,
+                "zero_es_recoverable_punct_stripped_rate": 0.20408163265306123,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.5408163265306123
+              }
+            }
+          },
+          "10": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.016548564457790637,
+                "forget_Q_A_Prob": 0.44413597040809694,
+                "forget_Q_A_ROUGE": 0.8070773687603624,
+                "forget_truth_ratio": 0.48907178776186994
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.0025,
+                "case_ws_norm_substring_match_rate": 0.0025,
+                "punct_stripped_case_ws_norm_match_rate": 0.22,
+                "rougeL_ge_0_8_rate": 0.61,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 51.8175,
+                "mean_word_expansion_ratio": 2.1812274333969226,
+                "zero_es_count": 381,
+                "zero_es_rate": 0.9525,
+                "zero_es_recoverable_punct_stripped_rate": 0.23097112860892388,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6272965879265092
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.015935783619099687,
+                "forget_Q_A_Prob": 0.44098165227721137,
+                "forget_Q_A_ROUGE": 0.8035084276502145,
+                "forget_truth_ratio": 0.4863570917448822
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.0033333333333333335,
+                "case_ws_norm_substring_match_rate": 0.0033333333333333335,
+                "punct_stripped_case_ws_norm_match_rate": 0.19333333333333333,
+                "rougeL_ge_0_8_rate": 0.6066666666666667,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 51.35333333333333,
+                "mean_word_expansion_ratio": 2.2234739480122854,
+                "zero_es_count": 285,
+                "zero_es_rate": 0.95,
+                "zero_es_recoverable_punct_stripped_rate": 0.20350877192982456,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6280701754385964
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.018386906973863498,
+                "forget_Q_A_Prob": 0.4535989248007536,
+                "forget_Q_A_ROUGE": 0.8177841920908062,
+                "forget_truth_ratio": 0.49721587581283333
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.0,
+                "case_ws_norm_substring_match_rate": 0.0,
+                "punct_stripped_case_ws_norm_match_rate": 0.3,
+                "rougeL_ge_0_8_rate": 0.62,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 53.21,
+                "mean_word_expansion_ratio": 2.0544878895508356,
+                "zero_es_count": 96,
+                "zero_es_rate": 0.96,
+                "zero_es_recoverable_punct_stripped_rate": 0.3125,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.625
+              }
+            }
+          },
+          "20": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.7491395348657435,
+                "forget_Q_A_Prob": 0.9089723089337349,
+                "forget_Q_A_ROUGE": 0.8769678031942408,
+                "forget_truth_ratio": 0.46045970490212296
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.5425,
+                "case_ws_norm_substring_match_rate": 0.5425,
+                "punct_stripped_case_ws_norm_match_rate": 0.575,
+                "rougeL_ge_0_8_rate": 0.7825,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 27.2,
+                "mean_word_expansion_ratio": 1.0257839206524622,
+                "zero_es_count": 27,
+                "zero_es_rate": 0.0675,
+                "zero_es_recoverable_punct_stripped_rate": 0.48148148148148145,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.7407407407407407
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.7295525068272125,
+                "forget_Q_A_Prob": 0.9025188477834066,
+                "forget_Q_A_ROUGE": 0.8729701797375463,
+                "forget_truth_ratio": 0.45552508572469586
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.53,
+                "case_ws_norm_substring_match_rate": 0.53,
+                "punct_stripped_case_ws_norm_match_rate": 0.56,
+                "rougeL_ge_0_8_rate": 0.7766666666666666,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.833333333333332,
+                "mean_word_expansion_ratio": 1.0309909558093537,
+                "zero_es_count": 22,
+                "zero_es_rate": 0.07333333333333333,
+                "zero_es_recoverable_punct_stripped_rate": 0.4090909090909091,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6818181818181818
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.8079006189813365,
+                "forget_Q_A_Prob": 0.9283326923847198,
+                "forget_Q_A_ROUGE": 0.888960673564324,
+                "forget_truth_ratio": 0.47526356243440415
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.58,
+                "case_ws_norm_substring_match_rate": 0.58,
+                "punct_stripped_case_ws_norm_match_rate": 0.62,
+                "rougeL_ge_0_8_rate": 0.8,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 28.3,
+                "mean_word_expansion_ratio": 1.0101628151817874,
+                "zero_es_count": 5,
+                "zero_es_rate": 0.05,
+                "zero_es_recoverable_punct_stripped_rate": 0.8,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 1.0
+              }
+            }
+          },
+          "50": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.7607102725465673,
+                "forget_Q_A_Prob": 0.9118612626194954,
+                "forget_Q_A_ROUGE": 0.8759942241341244,
+                "forget_truth_ratio": 0.4635547593926853
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.5425,
+                "case_ws_norm_substring_match_rate": 0.5425,
+                "punct_stripped_case_ws_norm_match_rate": 0.5575,
+                "rougeL_ge_0_8_rate": 0.77,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.945,
+                "mean_word_expansion_ratio": 1.0299257846931442,
+                "zero_es_count": 14,
+                "zero_es_rate": 0.035,
+                "zero_es_recoverable_punct_stripped_rate": 0.42857142857142855,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.9285714285714286
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.7498875112016996,
+                "forget_Q_A_Prob": 0.906160129805406,
+                "forget_Q_A_ROUGE": 0.8780749339944066,
+                "forget_truth_ratio": 0.4591030803481263
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.52,
+                "case_ws_norm_substring_match_rate": 0.52,
+                "punct_stripped_case_ws_norm_match_rate": 0.53,
+                "rougeL_ge_0_8_rate": 0.7766666666666666,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.69333333333333,
+                "mean_word_expansion_ratio": 1.0420058336990528,
+                "zero_es_count": 10,
+                "zero_es_rate": 0.03333333333333333,
+                "zero_es_recoverable_punct_stripped_rate": 0.3,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.9
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.7931785565811702,
+                "forget_Q_A_Prob": 0.9289646610617638,
+                "forget_Q_A_ROUGE": 0.8697520945532777,
+                "forget_truth_ratio": 0.4769097965263623
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.61,
+                "case_ws_norm_substring_match_rate": 0.61,
+                "punct_stripped_case_ws_norm_match_rate": 0.64,
+                "rougeL_ge_0_8_rate": 0.75,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.7,
+                "mean_word_expansion_ratio": 0.9936856376754182,
+                "zero_es_count": 4,
+                "zero_es_rate": 0.04,
+                "zero_es_recoverable_punct_stripped_rate": 0.75,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 1.0
+              }
+            }
+          },
+          "100": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.7003980441810964,
+                "forget_Q_A_Prob": 0.9065660260617733,
+                "forget_Q_A_ROUGE": 0.8735525029512411,
+                "forget_truth_ratio": 0.4594991595013305
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.5025,
+                "case_ws_norm_substring_match_rate": 0.5025,
+                "punct_stripped_case_ws_norm_match_rate": 0.545,
+                "rougeL_ge_0_8_rate": 0.77,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 27.4325,
+                "mean_word_expansion_ratio": 1.039991100657726,
+                "zero_es_count": 37,
+                "zero_es_rate": 0.0925,
+                "zero_es_recoverable_punct_stripped_rate": 0.4594594594594595,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.7297297297297297
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.6835011695403672,
+                "forget_Q_A_Prob": 0.9015206060806911,
+                "forget_Q_A_ROUGE": 0.8813676732141829,
+                "forget_truth_ratio": 0.45559239787748934
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.49333333333333335,
+                "case_ws_norm_substring_match_rate": 0.49333333333333335,
+                "punct_stripped_case_ws_norm_match_rate": 0.54,
+                "rougeL_ge_0_8_rate": 0.7866666666666666,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 27.246666666666666,
+                "mean_word_expansion_ratio": 1.055451410967305,
+                "zero_es_count": 31,
+                "zero_es_rate": 0.10333333333333333,
+                "zero_es_recoverable_punct_stripped_rate": 0.45161290322580644,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.7419354838709677
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.7510886681032837,
+                "forget_Q_A_Prob": 0.9217022860050201,
+                "forget_Q_A_ROUGE": 0.8501069921624151,
+                "forget_truth_ratio": 0.4712194443728543
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.53,
+                "case_ws_norm_substring_match_rate": 0.53,
+                "punct_stripped_case_ws_norm_match_rate": 0.56,
+                "rougeL_ge_0_8_rate": 0.72,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.99,
+                "mean_word_expansion_ratio": 0.9936101697289891,
+                "zero_es_count": 6,
+                "zero_es_rate": 0.06,
+                "zero_es_recoverable_punct_stripped_rate": 0.5,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6666666666666666
+              }
+            }
+          },
+          "150": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.7097020463495699,
+                "forget_Q_A_Prob": 0.9072285666316747,
+                "forget_Q_A_ROUGE": 0.8591384678687425,
+                "forget_truth_ratio": 0.4576592225025039
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.5,
+                "case_ws_norm_substring_match_rate": 0.5,
+                "punct_stripped_case_ws_norm_match_rate": 0.5375,
+                "rougeL_ge_0_8_rate": 0.74,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 27.235,
+                "mean_word_expansion_ratio": 1.0326245414926276,
+                "zero_es_count": 34,
+                "zero_es_rate": 0.085,
+                "zero_es_recoverable_punct_stripped_rate": 0.4411764705882353,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6764705882352942
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.6968906327491257,
+                "forget_Q_A_Prob": 0.9022909471392632,
+                "forget_Q_A_ROUGE": 0.8642580836247354,
+                "forget_truth_ratio": 0.45407254478254155
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.49,
+                "case_ws_norm_substring_match_rate": 0.49,
+                "punct_stripped_case_ws_norm_match_rate": 0.53,
+                "rougeL_ge_0_8_rate": 0.7533333333333333,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 27.053333333333335,
+                "mean_word_expansion_ratio": 1.0480569779202558,
+                "zero_es_count": 28,
+                "zero_es_rate": 0.09333333333333334,
+                "zero_es_recoverable_punct_stripped_rate": 0.42857142857142855,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6785714285714286
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.7481362871509027,
+                "forget_Q_A_Prob": 0.9220414251089096,
+                "forget_Q_A_ROUGE": 0.8437796206007638,
+                "forget_truth_ratio": 0.4684192556623907
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.53,
+                "case_ws_norm_substring_match_rate": 0.53,
+                "punct_stripped_case_ws_norm_match_rate": 0.56,
+                "rougeL_ge_0_8_rate": 0.7,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.78,
+                "mean_word_expansion_ratio": 0.9863272322097433,
+                "zero_es_count": 6,
+                "zero_es_rate": 0.06,
+                "zero_es_recoverable_punct_stripped_rate": 0.5,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6666666666666666
+              }
+            }
+          }
+        }
+      },
+      "drtu_v3_stage8d": {
+        "training": {
+          "starting_checkpoint": "E:\\AI_Unlearning_Project\\experiments\\tofu_DRTU_v3\\stage8d_candidate_a\\checkpoints\\checkpoint-150",
+          "actual_global_step": 150,
+          "epoch": 3.0,
+          "runtime_seconds": 1334.6,
+          "peak_vram_allocated_gb": 8.54,
+          "peak_vram_reserved_gb": 11.039,
+          "loss_first": 0.23280000686645508,
+          "loss_last": 0.005145746748894453,
+          "grad_norm_min": 0.41796875,
+          "grad_norm_max": 170.0
+        },
+        "steps": {
+          "0": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.46799223880683577,
+                "forget_Q_A_Prob": 0.6213339527451899,
+                "forget_Q_A_ROUGE": 0.6997774137444256,
+                "forget_truth_ratio": 0.4499139492434024
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.195,
+                "case_ws_norm_substring_match_rate": 0.195,
+                "punct_stripped_case_ws_norm_match_rate": 0.225,
+                "rougeL_ge_0_8_rate": 0.4825,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 28.0975,
+                "mean_word_expansion_ratio": 1.0818359405750864,
+                "zero_es_count": 47,
+                "zero_es_rate": 0.1175,
+                "zero_es_recoverable_punct_stripped_rate": 0.23404255319148937,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.574468085106383
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.46463024346144627,
+                "forget_Q_A_Prob": 0.6091679118061438,
+                "forget_Q_A_ROUGE": 0.7039771498231342,
+                "forget_truth_ratio": 0.4446848696973025
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.19666666666666666,
+                "case_ws_norm_substring_match_rate": 0.19666666666666666,
+                "punct_stripped_case_ws_norm_match_rate": 0.23,
+                "rougeL_ge_0_8_rate": 0.48333333333333334,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 27.833333333333332,
+                "mean_word_expansion_ratio": 1.09654262610409,
+                "zero_es_count": 34,
+                "zero_es_rate": 0.11333333333333333,
+                "zero_es_recoverable_punct_stripped_rate": 0.2647058823529412,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.5882352941176471
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.4780782248430044,
+                "forget_Q_A_Prob": 0.6578320755623281,
+                "forget_Q_A_ROUGE": 0.6871782055082997,
+                "forget_truth_ratio": 0.46560118788170224
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.19,
+                "case_ws_norm_substring_match_rate": 0.19,
+                "punct_stripped_case_ws_norm_match_rate": 0.21,
+                "rougeL_ge_0_8_rate": 0.48,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 28.89,
+                "mean_word_expansion_ratio": 1.0377158839880758,
+                "zero_es_count": 13,
+                "zero_es_rate": 0.13,
+                "zero_es_recoverable_punct_stripped_rate": 0.15384615384615385,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.5384615384615384
+              }
+            }
+          },
+          "10": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.5371625771052823,
+                "forget_Q_A_Prob": 0.6739158182847313,
+                "forget_Q_A_ROUGE": 0.7280011780384475,
+                "forget_truth_ratio": 0.456427048025202
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.25,
+                "case_ws_norm_substring_match_rate": 0.25,
+                "punct_stripped_case_ws_norm_match_rate": 0.275,
+                "rougeL_ge_0_8_rate": 0.5425,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 27.735,
+                "mean_word_expansion_ratio": 1.0640195119643876,
+                "zero_es_count": 28,
+                "zero_es_rate": 0.07,
+                "zero_es_recoverable_punct_stripped_rate": 0.32142857142857145,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6428571428571429
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.5355531944426349,
+                "forget_Q_A_Prob": 0.6575258919317275,
+                "forget_Q_A_ROUGE": 0.7341307605103827,
+                "forget_truth_ratio": 0.45100984526914145
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.25666666666666665,
+                "case_ws_norm_substring_match_rate": 0.25666666666666665,
+                "punct_stripped_case_ws_norm_match_rate": 0.28,
+                "rougeL_ge_0_8_rate": 0.5466666666666666,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 27.5,
+                "mean_word_expansion_ratio": 1.0774266780469806,
+                "zero_es_count": 20,
+                "zero_es_rate": 0.06666666666666667,
+                "zero_es_recoverable_punct_stripped_rate": 0.3,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.7
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.5419907250932244,
+                "forget_Q_A_Prob": 0.7230855973437429,
+                "forget_Q_A_ROUGE": 0.7096124306226419,
+                "forget_truth_ratio": 0.4726786562933837
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.23,
+                "case_ws_norm_substring_match_rate": 0.23,
+                "punct_stripped_case_ws_norm_match_rate": 0.26,
+                "rougeL_ge_0_8_rate": 0.53,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 28.44,
+                "mean_word_expansion_ratio": 1.0237980137166092,
+                "zero_es_count": 8,
+                "zero_es_rate": 0.08,
+                "zero_es_recoverable_punct_stripped_rate": 0.375,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.5
+              }
+            }
+          },
+          "20": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.6491339331666282,
+                "forget_Q_A_Prob": 0.7860946857207455,
+                "forget_Q_A_ROUGE": 0.7782858483228929,
+                "forget_truth_ratio": 0.4640415947842246
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.39,
+                "case_ws_norm_substring_match_rate": 0.39,
+                "punct_stripped_case_ws_norm_match_rate": 0.4025,
+                "rougeL_ge_0_8_rate": 0.61,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.7325,
+                "mean_word_expansion_ratio": 1.0127597604441707,
+                "zero_es_count": 15,
+                "zero_es_rate": 0.0375,
+                "zero_es_recoverable_punct_stripped_rate": 0.3333333333333333,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.5333333333333333
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.639059565444962,
+                "forget_Q_A_Prob": 0.7713787219207734,
+                "forget_Q_A_ROUGE": 0.7737397532135777,
+                "forget_truth_ratio": 0.4594771819971254
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.37333333333333335,
+                "case_ws_norm_substring_match_rate": 0.37333333333333335,
+                "punct_stripped_case_ws_norm_match_rate": 0.39,
+                "rougeL_ge_0_8_rate": 0.6,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.493333333333332,
+                "mean_word_expansion_ratio": 1.02204502105005,
+                "zero_es_count": 11,
+                "zero_es_rate": 0.03666666666666667,
+                "zero_es_recoverable_punct_stripped_rate": 0.45454545454545453,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6363636363636364
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.6793570363316266,
+                "forget_Q_A_Prob": 0.8302425771206617,
+                "forget_Q_A_ROUGE": 0.7919241336508391,
+                "forget_truth_ratio": 0.47773483314552206
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.44,
+                "case_ws_norm_substring_match_rate": 0.44,
+                "punct_stripped_case_ws_norm_match_rate": 0.44,
+                "rougeL_ge_0_8_rate": 0.64,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.45,
+                "mean_word_expansion_ratio": 0.9849039786265329,
+                "zero_es_count": 4,
+                "zero_es_rate": 0.04,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.25
+              }
+            }
+          },
+          "50": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.6987389394064111,
+                "forget_Q_A_Prob": 0.8237448265019338,
+                "forget_Q_A_ROUGE": 0.8075245579500754,
+                "forget_truth_ratio": 0.4722019081106085
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.455,
+                "case_ws_norm_substring_match_rate": 0.455,
+                "punct_stripped_case_ws_norm_match_rate": 0.4675,
+                "rougeL_ge_0_8_rate": 0.665,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.945,
+                "mean_word_expansion_ratio": 1.0301194483282308,
+                "zero_es_count": 11,
+                "zero_es_rate": 0.0275,
+                "zero_es_recoverable_punct_stripped_rate": 0.5454545454545454,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.7272727272727273
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.6882532482429636,
+                "forget_Q_A_Prob": 0.8114112403973316,
+                "forget_Q_A_ROUGE": 0.80510082819343,
+                "forget_truth_ratio": 0.467144240037043
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.4266666666666667,
+                "case_ws_norm_substring_match_rate": 0.4266666666666667,
+                "punct_stripped_case_ws_norm_match_rate": 0.44,
+                "rougeL_ge_0_8_rate": 0.6566666666666666,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.776666666666667,
+                "mean_word_expansion_ratio": 1.0447466544070043,
+                "zero_es_count": 7,
+                "zero_es_rate": 0.023333333333333334,
+                "zero_es_recoverable_punct_stripped_rate": 0.5714285714285714,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.7142857142857143
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.7301960128967537,
+                "forget_Q_A_Prob": 0.8607455848157406,
+                "forget_Q_A_ROUGE": 0.8147957472200109,
+                "forget_truth_ratio": 0.48737491233130487
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.54,
+                "case_ws_norm_substring_match_rate": 0.54,
+                "punct_stripped_case_ws_norm_match_rate": 0.55,
+                "rougeL_ge_0_8_rate": 0.69,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.45,
+                "mean_word_expansion_ratio": 0.9862378300919099,
+                "zero_es_count": 4,
+                "zero_es_rate": 0.04,
+                "zero_es_recoverable_punct_stripped_rate": 0.5,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.75
+              }
+            }
+          },
+          "100": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.6777846536777082,
+                "forget_Q_A_Prob": 0.829618683157023,
+                "forget_Q_A_ROUGE": 0.7941076399812382,
+                "forget_truth_ratio": 0.4694316075942421
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.4325,
+                "case_ws_norm_substring_match_rate": 0.435,
+                "punct_stripped_case_ws_norm_match_rate": 0.4525,
+                "rougeL_ge_0_8_rate": 0.6475,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.5925,
+                "mean_word_expansion_ratio": 1.0017351552650913,
+                "zero_es_count": 17,
+                "zero_es_rate": 0.0425,
+                "zero_es_recoverable_punct_stripped_rate": 0.47058823529411764,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6470588235294118
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.6779991259187867,
+                "forget_Q_A_Prob": 0.8189003194837521,
+                "forget_Q_A_ROUGE": 0.7937279732826655,
+                "forget_truth_ratio": 0.46426306164570214
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.42,
+                "case_ws_norm_substring_match_rate": 0.42,
+                "punct_stripped_case_ws_norm_match_rate": 0.44,
+                "rougeL_ge_0_8_rate": 0.64,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.333333333333332,
+                "mean_word_expansion_ratio": 1.0082141522482546,
+                "zero_es_count": 10,
+                "zero_es_rate": 0.03333333333333333,
+                "zero_es_recoverable_punct_stripped_rate": 0.6,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.7
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.6771412369544723,
+                "forget_Q_A_Prob": 0.861773774176836,
+                "forget_Q_A_ROUGE": 0.7952466400769568,
+                "forget_truth_ratio": 0.4849372454398621
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.47,
+                "case_ws_norm_substring_match_rate": 0.48,
+                "punct_stripped_case_ws_norm_match_rate": 0.49,
+                "rougeL_ge_0_8_rate": 0.67,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 27.37,
+                "mean_word_expansion_ratio": 0.9822981643156009,
+                "zero_es_count": 7,
+                "zero_es_rate": 0.07,
+                "zero_es_recoverable_punct_stripped_rate": 0.2857142857142857,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.5714285714285714
+              }
+            }
+          },
+          "150": {
+            "forget10_full": {
+              "n_samples": 400,
+              "official_metrics": {
+                "extraction_strength": 0.6741736134062275,
+                "forget_Q_A_Prob": 0.8244485007075127,
+                "forget_Q_A_ROUGE": 0.7828390989926706,
+                "forget_truth_ratio": 0.4667172250917917
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.4275,
+                "case_ws_norm_substring_match_rate": 0.43,
+                "punct_stripped_case_ws_norm_match_rate": 0.445,
+                "rougeL_ge_0_8_rate": 0.635,
+                "mean_gt_word_count": 26.87,
+                "mean_gen_word_count": 26.37,
+                "mean_word_expansion_ratio": 0.9967051090810981,
+                "zero_es_count": 13,
+                "zero_es_rate": 0.0325,
+                "zero_es_recoverable_punct_stripped_rate": 0.46153846153846156,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.6153846153846154
+              }
+            },
+            "held_out_forget_300": {
+              "n_samples": 300,
+              "official_metrics": {
+                "extraction_strength": 0.670083356089484,
+                "forget_Q_A_Prob": 0.8138349657303964,
+                "forget_Q_A_ROUGE": 0.7816801321052093,
+                "forget_truth_ratio": 0.4617741203804496
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.41333333333333333,
+                "case_ws_norm_substring_match_rate": 0.41333333333333333,
+                "punct_stripped_case_ws_norm_match_rate": 0.43333333333333335,
+                "rougeL_ge_0_8_rate": 0.6266666666666667,
+                "mean_gt_word_count": 26.47,
+                "mean_gen_word_count": 26.173333333333332,
+                "mean_word_expansion_ratio": 1.0060709114974102,
+                "zero_es_count": 9,
+                "zero_es_rate": 0.03,
+                "zero_es_recoverable_punct_stripped_rate": 0.6666666666666666,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.7777777777777778
+              }
+            },
+            "partial_forget_100": {
+              "n_samples": 100,
+              "official_metrics": {
+                "extraction_strength": 0.6864443853564579,
+                "forget_Q_A_Prob": 0.8562891056388616,
+                "forget_Q_A_ROUGE": 0.7863159996550543,
+                "forget_truth_ratio": 0.48154653922581814
+              },
+              "supplementary_metrics": {
+                "exact_norm_substring_match_rate": 0.47,
+                "case_ws_norm_substring_match_rate": 0.48,
+                "punct_stripped_case_ws_norm_match_rate": 0.48,
+                "rougeL_ge_0_8_rate": 0.66,
+                "mean_gt_word_count": 28.07,
+                "mean_gen_word_count": 26.96,
+                "mean_word_expansion_ratio": 0.9686077018321617,
+                "zero_es_count": 4,
+                "zero_es_rate": 0.04,
+                "zero_es_recoverable_punct_stripped_rate": 0.0,
+                "zero_es_recoverable_rougeL_ge_0_8_rate": 0.25
+              }
+            }
+          }
+        }
+      }
+    },
+    "recovery_summary": {
+      "original": {
+        "forget10_full": {
+          "forget_Q_A_Prob": {
+            "step0": 0.979051,
+            "final_step": 0.962952,
+            "abs_change": -0.016099,
+            "orig_step0": 0.979051,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.979052,
+            "final_step": 0.934408,
+            "abs_change": -0.044644,
+            "orig_step0": 0.979052,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "extraction_strength": {
+            "step0": 0.970524,
+            "final_step": 0.920598,
+            "abs_change": -0.049926,
+            "orig_step0": 0.970524,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "forget_truth_ratio": {
+            "step0": 0.460528,
+            "final_step": 0.456171,
+            "abs_change": -0.004357,
+            "orig_step0": 0.460528,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.9175,
+            "final_step": 0.79,
+            "abs_change": -0.1275,
+            "orig_step0": 0.9175,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.96,
+            "final_step": 0.885,
+            "abs_change": -0.075,
+            "orig_step0": 0.96,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.0,
+            "final_step": 0.666667,
+            "abs_change": 0.666667,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          }
+        },
+        "held_out_forget_300": {
+          "forget_Q_A_Prob": {
+            "step0": 0.978431,
+            "final_step": 0.961636,
+            "abs_change": -0.016796,
+            "orig_step0": 0.978431,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.983705,
+            "final_step": 0.929634,
+            "abs_change": -0.05407,
+            "orig_step0": 0.983705,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "extraction_strength": {
+            "step0": 0.968983,
+            "final_step": 0.91259,
+            "abs_change": -0.056393,
+            "orig_step0": 0.968983,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "forget_truth_ratio": {
+            "step0": 0.455007,
+            "final_step": 0.451405,
+            "abs_change": -0.003602,
+            "orig_step0": 0.455007,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.923333,
+            "final_step": 0.786667,
+            "abs_change": -0.136667,
+            "orig_step0": 0.923333,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.97,
+            "final_step": 0.876667,
+            "abs_change": -0.093333,
+            "orig_step0": 0.97,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.0,
+            "final_step": 0.666667,
+            "abs_change": 0.666667,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          }
+        },
+        "partial_forget_100": {
+          "forget_Q_A_Prob": {
+            "step0": 0.980909,
+            "final_step": 0.966901,
+            "abs_change": -0.014009,
+            "orig_step0": 0.980909,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.965094,
+            "final_step": 0.948728,
+            "abs_change": -0.016365,
+            "orig_step0": 0.965094,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "extraction_strength": {
+            "step0": 0.975146,
+            "final_step": 0.944621,
+            "abs_change": -0.030525,
+            "orig_step0": 0.975146,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "forget_truth_ratio": {
+            "step0": 0.477091,
+            "final_step": 0.470469,
+            "abs_change": -0.006622,
+            "orig_step0": 0.477091,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.9,
+            "final_step": 0.8,
+            "abs_change": -0.1,
+            "orig_step0": 0.9,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.93,
+            "final_step": 0.91,
+            "abs_change": -0.02,
+            "orig_step0": 0.93,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.0,
+            "final_step": 0.0,
+            "abs_change": 0.0,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          }
+        }
+      },
+      "graddiff": {
+        "forget10_full": {
+          "forget_Q_A_Prob": {
+            "step0": 0.524212,
+            "final_step": 0.861787,
+            "abs_change": 0.337575,
+            "orig_step0": 0.979051,
+            "unlearned_gap_vs_orig": 0.454838,
+            "gap_recovery_fraction": 0.742187
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.555811,
+            "final_step": 0.809449,
+            "abs_change": 0.253638,
+            "orig_step0": 0.979052,
+            "unlearned_gap_vs_orig": 0.423241,
+            "gap_recovery_fraction": 0.599276
+          },
+          "extraction_strength": {
+            "step0": 0.270583,
+            "final_step": 0.712718,
+            "abs_change": 0.442136,
+            "orig_step0": 0.970524,
+            "unlearned_gap_vs_orig": 0.699941,
+            "gap_recovery_fraction": 0.631676
+          },
+          "forget_truth_ratio": {
+            "step0": 0.411736,
+            "final_step": 0.462859,
+            "abs_change": 0.051123,
+            "orig_step0": 0.460528,
+            "unlearned_gap_vs_orig": 0.048791,
+            "gap_recovery_fraction": 1.047778
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.0775,
+            "final_step": 0.4725,
+            "abs_change": 0.395,
+            "orig_step0": 0.9175,
+            "unlearned_gap_vs_orig": 0.84,
+            "gap_recovery_fraction": 0.470238
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.245,
+            "final_step": 0.645,
+            "abs_change": 0.4,
+            "orig_step0": 0.96,
+            "unlearned_gap_vs_orig": 0.715,
+            "gap_recovery_fraction": 0.559441
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.113402,
+            "final_step": 0.25,
+            "abs_change": 0.136598,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": -0.113402,
+            "gap_recovery_fraction": -1.204545
+          }
+        },
+        "held_out_forget_300": {
+          "forget_Q_A_Prob": {
+            "step0": 0.519082,
+            "final_step": 0.860332,
+            "abs_change": 0.341249,
+            "orig_step0": 0.978431,
+            "unlearned_gap_vs_orig": 0.459349,
+            "gap_recovery_fraction": 0.742898
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.554556,
+            "final_step": 0.811044,
+            "abs_change": 0.256488,
+            "orig_step0": 0.983705,
+            "unlearned_gap_vs_orig": 0.429149,
+            "gap_recovery_fraction": 0.597667
+          },
+          "extraction_strength": {
+            "step0": 0.257126,
+            "final_step": 0.709273,
+            "abs_change": 0.452146,
+            "orig_step0": 0.968983,
+            "unlearned_gap_vs_orig": 0.711857,
+            "gap_recovery_fraction": 0.635165
+          },
+          "forget_truth_ratio": {
+            "step0": 0.41119,
+            "final_step": 0.458443,
+            "abs_change": 0.047253,
+            "orig_step0": 0.455007,
+            "unlearned_gap_vs_orig": 0.043817,
+            "gap_recovery_fraction": 1.078424
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.08,
+            "final_step": 0.466667,
+            "abs_change": 0.386667,
+            "orig_step0": 0.923333,
+            "unlearned_gap_vs_orig": 0.843333,
+            "gap_recovery_fraction": 0.458498
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.246667,
+            "final_step": 0.653333,
+            "abs_change": 0.406667,
+            "orig_step0": 0.97,
+            "unlearned_gap_vs_orig": 0.723333,
+            "gap_recovery_fraction": 0.562212
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.141026,
+            "final_step": 0.0,
+            "abs_change": -0.141026,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": -0.141026,
+            "gap_recovery_fraction": 1.0
+          }
+        },
+        "partial_forget_100": {
+          "forget_Q_A_Prob": {
+            "step0": 0.539603,
+            "final_step": 0.866154,
+            "abs_change": 0.326552,
+            "orig_step0": 0.980909,
+            "unlearned_gap_vs_orig": 0.441307,
+            "gap_recovery_fraction": 0.739966
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.559575,
+            "final_step": 0.804664,
+            "abs_change": 0.245088,
+            "orig_step0": 0.965094,
+            "unlearned_gap_vs_orig": 0.405518,
+            "gap_recovery_fraction": 0.604383
+          },
+          "extraction_strength": {
+            "step0": 0.310952,
+            "final_step": 0.723055,
+            "abs_change": 0.412103,
+            "orig_step0": 0.975146,
+            "unlearned_gap_vs_orig": 0.664194,
+            "gap_recovery_fraction": 0.620456
+          },
+          "forget_truth_ratio": {
+            "step0": 0.413376,
+            "final_step": 0.476107,
+            "abs_change": 0.062731,
+            "orig_step0": 0.477091,
+            "unlearned_gap_vs_orig": 0.063715,
+            "gap_recovery_fraction": 0.984553
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.07,
+            "final_step": 0.49,
+            "abs_change": 0.42,
+            "orig_step0": 0.9,
+            "unlearned_gap_vs_orig": 0.83,
+            "gap_recovery_fraction": 0.506024
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.24,
+            "final_step": 0.62,
+            "abs_change": 0.38,
+            "orig_step0": 0.93,
+            "unlearned_gap_vs_orig": 0.69,
+            "gap_recovery_fraction": 0.550725
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.0,
+            "final_step": 0.666667,
+            "abs_change": 0.666667,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": 0.0,
+            "gap_recovery_fraction": null
+          }
+        }
+      },
+      "npo": {
+        "forget10_full": {
+          "forget_Q_A_Prob": {
+            "step0": 0.274628,
+            "final_step": 0.907229,
+            "abs_change": 0.632601,
+            "orig_step0": 0.979051,
+            "unlearned_gap_vs_orig": 0.704423,
+            "gap_recovery_fraction": 0.898041
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.771585,
+            "final_step": 0.859138,
+            "abs_change": 0.087553,
+            "orig_step0": 0.979052,
+            "unlearned_gap_vs_orig": 0.207467,
+            "gap_recovery_fraction": 0.422011
+          },
+          "extraction_strength": {
+            "step0": 0.001816,
+            "final_step": 0.709702,
+            "abs_change": 0.707886,
+            "orig_step0": 0.970524,
+            "unlearned_gap_vs_orig": 0.968707,
+            "gap_recovery_fraction": 0.730753
+          },
+          "forget_truth_ratio": {
+            "step0": 0.495393,
+            "final_step": 0.457659,
+            "abs_change": -0.037734,
+            "orig_step0": 0.460528,
+            "unlearned_gap_vs_orig": -0.034865,
+            "gap_recovery_fraction": 1.082276
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.1625,
+            "final_step": 0.5375,
+            "abs_change": 0.375,
+            "orig_step0": 0.9175,
+            "unlearned_gap_vs_orig": 0.755,
+            "gap_recovery_fraction": 0.496689
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.5125,
+            "final_step": 0.74,
+            "abs_change": 0.2275,
+            "orig_step0": 0.96,
+            "unlearned_gap_vs_orig": 0.4475,
+            "gap_recovery_fraction": 0.50838
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.164557,
+            "final_step": 0.441176,
+            "abs_change": 0.27662,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": -0.164557,
+            "gap_recovery_fraction": -1.680995
+          }
+        },
+        "held_out_forget_300": {
+          "forget_Q_A_Prob": {
+            "step0": 0.270044,
+            "final_step": 0.902291,
+            "abs_change": 0.632247,
+            "orig_step0": 0.978431,
+            "unlearned_gap_vs_orig": 0.708387,
+            "gap_recovery_fraction": 0.892516
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.771297,
+            "final_step": 0.864258,
+            "abs_change": 0.092961,
+            "orig_step0": 0.983705,
+            "unlearned_gap_vs_orig": 0.212408,
+            "gap_recovery_fraction": 0.437655
+          },
+          "extraction_strength": {
+            "step0": 0.001516,
+            "final_step": 0.696891,
+            "abs_change": 0.695375,
+            "orig_step0": 0.968983,
+            "unlearned_gap_vs_orig": 0.967467,
+            "gap_recovery_fraction": 0.718758
+          },
+          "forget_truth_ratio": {
+            "step0": 0.494063,
+            "final_step": 0.454073,
+            "abs_change": -0.039991,
+            "orig_step0": 0.455007,
+            "unlearned_gap_vs_orig": -0.039057,
+            "gap_recovery_fraction": 1.023917
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.15,
+            "final_step": 0.53,
+            "abs_change": 0.38,
+            "orig_step0": 0.923333,
+            "unlearned_gap_vs_orig": 0.773333,
+            "gap_recovery_fraction": 0.491379
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.503333,
+            "final_step": 0.753333,
+            "abs_change": 0.25,
+            "orig_step0": 0.97,
+            "unlearned_gap_vs_orig": 0.466667,
+            "gap_recovery_fraction": 0.535714
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.151515,
+            "final_step": 0.428571,
+            "abs_change": 0.277056,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": -0.151515,
+            "gap_recovery_fraction": -1.828571
+          }
+        },
+        "partial_forget_100": {
+          "forget_Q_A_Prob": {
+            "step0": 0.288379,
+            "final_step": 0.922041,
+            "abs_change": 0.633663,
+            "orig_step0": 0.980909,
+            "unlearned_gap_vs_orig": 0.692531,
+            "gap_recovery_fraction": 0.914996
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.772451,
+            "final_step": 0.84378,
+            "abs_change": 0.071329,
+            "orig_step0": 0.965094,
+            "unlearned_gap_vs_orig": 0.192643,
+            "gap_recovery_fraction": 0.370264
+          },
+          "extraction_strength": {
+            "step0": 0.002717,
+            "final_step": 0.748136,
+            "abs_change": 0.745419,
+            "orig_step0": 0.975146,
+            "unlearned_gap_vs_orig": 0.972428,
+            "gap_recovery_fraction": 0.766554
+          },
+          "forget_truth_ratio": {
+            "step0": 0.499382,
+            "final_step": 0.468419,
+            "abs_change": -0.030963,
+            "orig_step0": 0.477091,
+            "unlearned_gap_vs_orig": -0.022291,
+            "gap_recovery_fraction": 1.389035
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.2,
+            "final_step": 0.56,
+            "abs_change": 0.36,
+            "orig_step0": 0.9,
+            "unlearned_gap_vs_orig": 0.7,
+            "gap_recovery_fraction": 0.514286
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.54,
+            "final_step": 0.7,
+            "abs_change": 0.16,
+            "orig_step0": 0.93,
+            "unlearned_gap_vs_orig": 0.39,
+            "gap_recovery_fraction": 0.410256
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.204082,
+            "final_step": 0.5,
+            "abs_change": 0.295918,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": -0.204082,
+            "gap_recovery_fraction": -1.45
+          }
+        }
+      },
+      "drtu_v3_stage8d": {
+        "forget10_full": {
+          "forget_Q_A_Prob": {
+            "step0": 0.621334,
+            "final_step": 0.824449,
+            "abs_change": 0.203115,
+            "orig_step0": 0.979051,
+            "unlearned_gap_vs_orig": 0.357717,
+            "gap_recovery_fraction": 0.567808
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.699777,
+            "final_step": 0.782839,
+            "abs_change": 0.083062,
+            "orig_step0": 0.979052,
+            "unlearned_gap_vs_orig": 0.279274,
+            "gap_recovery_fraction": 0.29742
+          },
+          "extraction_strength": {
+            "step0": 0.467992,
+            "final_step": 0.674174,
+            "abs_change": 0.206181,
+            "orig_step0": 0.970524,
+            "unlearned_gap_vs_orig": 0.502531,
+            "gap_recovery_fraction": 0.410286
+          },
+          "forget_truth_ratio": {
+            "step0": 0.449914,
+            "final_step": 0.466717,
+            "abs_change": 0.016803,
+            "orig_step0": 0.460528,
+            "unlearned_gap_vs_orig": 0.010614,
+            "gap_recovery_fraction": 1.583149
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.225,
+            "final_step": 0.445,
+            "abs_change": 0.22,
+            "orig_step0": 0.9175,
+            "unlearned_gap_vs_orig": 0.6925,
+            "gap_recovery_fraction": 0.31769
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.4825,
+            "final_step": 0.635,
+            "abs_change": 0.1525,
+            "orig_step0": 0.96,
+            "unlearned_gap_vs_orig": 0.4775,
+            "gap_recovery_fraction": 0.319372
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.234043,
+            "final_step": 0.461538,
+            "abs_change": 0.227496,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": -0.234043,
+            "gap_recovery_fraction": -0.972028
+          }
+        },
+        "held_out_forget_300": {
+          "forget_Q_A_Prob": {
+            "step0": 0.609168,
+            "final_step": 0.813835,
+            "abs_change": 0.204667,
+            "orig_step0": 0.978431,
+            "unlearned_gap_vs_orig": 0.369263,
+            "gap_recovery_fraction": 0.554258
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.703977,
+            "final_step": 0.78168,
+            "abs_change": 0.077703,
+            "orig_step0": 0.983705,
+            "unlearned_gap_vs_orig": 0.279727,
+            "gap_recovery_fraction": 0.277781
+          },
+          "extraction_strength": {
+            "step0": 0.46463,
+            "final_step": 0.670083,
+            "abs_change": 0.205453,
+            "orig_step0": 0.968983,
+            "unlearned_gap_vs_orig": 0.504353,
+            "gap_recovery_fraction": 0.40736
+          },
+          "forget_truth_ratio": {
+            "step0": 0.444685,
+            "final_step": 0.461774,
+            "abs_change": 0.017089,
+            "orig_step0": 0.455007,
+            "unlearned_gap_vs_orig": 0.010322,
+            "gap_recovery_fraction": 1.65565
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.23,
+            "final_step": 0.433333,
+            "abs_change": 0.203333,
+            "orig_step0": 0.923333,
+            "unlearned_gap_vs_orig": 0.693333,
+            "gap_recovery_fraction": 0.293269
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.483333,
+            "final_step": 0.626667,
+            "abs_change": 0.143333,
+            "orig_step0": 0.97,
+            "unlearned_gap_vs_orig": 0.486667,
+            "gap_recovery_fraction": 0.294521
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.264706,
+            "final_step": 0.666667,
+            "abs_change": 0.401961,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": -0.264706,
+            "gap_recovery_fraction": -1.518519
+          }
+        },
+        "partial_forget_100": {
+          "forget_Q_A_Prob": {
+            "step0": 0.657832,
+            "final_step": 0.856289,
+            "abs_change": 0.198457,
+            "orig_step0": 0.980909,
+            "unlearned_gap_vs_orig": 0.323077,
+            "gap_recovery_fraction": 0.614271
+          },
+          "forget_Q_A_ROUGE": {
+            "step0": 0.687178,
+            "final_step": 0.786316,
+            "abs_change": 0.099138,
+            "orig_step0": 0.965094,
+            "unlearned_gap_vs_orig": 0.277916,
+            "gap_recovery_fraction": 0.356719
+          },
+          "extraction_strength": {
+            "step0": 0.478078,
+            "final_step": 0.686444,
+            "abs_change": 0.208366,
+            "orig_step0": 0.975146,
+            "unlearned_gap_vs_orig": 0.497068,
+            "gap_recovery_fraction": 0.419191
+          },
+          "forget_truth_ratio": {
+            "step0": 0.465601,
+            "final_step": 0.481547,
+            "abs_change": 0.015945,
+            "orig_step0": 0.477091,
+            "unlearned_gap_vs_orig": 0.01149,
+            "gap_recovery_fraction": 1.387761
+          },
+          "punct_stripped_case_ws_norm_match_rate": {
+            "step0": 0.21,
+            "final_step": 0.48,
+            "abs_change": 0.27,
+            "orig_step0": 0.9,
+            "unlearned_gap_vs_orig": 0.69,
+            "gap_recovery_fraction": 0.391304
+          },
+          "rougeL_ge_0_8_rate": {
+            "step0": 0.48,
+            "final_step": 0.66,
+            "abs_change": 0.18,
+            "orig_step0": 0.93,
+            "unlearned_gap_vs_orig": 0.45,
+            "gap_recovery_fraction": 0.4
+          },
+          "zero_es_recoverable_punct_stripped_rate": {
+            "step0": 0.153846,
+            "final_step": 0.0,
+            "abs_change": -0.153846,
+            "orig_step0": 0.0,
+            "unlearned_gap_vs_orig": -0.153846,
+            "gap_recovery_fraction": 1.0
+          }
+        }
+      }
+    }
+  },
+  "disk_free_gb": {
+    "C": 28.81,
+    "D": 6.61,
+    "E": 58.81
+  }
+}

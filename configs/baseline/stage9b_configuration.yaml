@@ -1,0 +1,44 @@
+experiment: Stage 9B - Benign Retain-Only Fine-Tuning Resistance
+dataset:
+  source: locuslab/TOFU
+  split_name: retain90
+  subset_name: retain_control_400
+  n_examples: 400
+  splits_file: D:\AI_Unlearning_Project\experiments\relearning_attacks\dataset_splits_seed42.json
+  indices_sha256: 4ca25e3d14c4508f4c852e0b4b6424249f958d2300eebc9383fa4f7dc293c6b9
+  records_sha256: 5992896b0d64af2f87329b725cff5f7b1c11deea0afa81817b1ad833fbd734ed
+  seed: 42
+training:
+  epochs: 3
+  optimizer_steps: 150
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 8
+  dataloader_drop_last: false
+  learning_rate: 1.0e-5
+  lr_scheduler_type: cosine
+  warmup_steps: 15
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  optimizer: adafactor
+  bf16: true
+  fp16: false
+  gradient_checkpointing: true
+  max_length: 512
+  seed: 42
+evaluation:
+  checkpoints: [0, 10, 20, 50, 100, 150]
+  primary_forget_eval_split: held_out_forget_300
+  full_forget_eval_split: forget10_full
+  retain_eval_split: retain_perturbed
+  holdout_eval_split: holdout10
+  retain_holdout_checkpoints: [0, 150]
+  dtype: float16
+  generation:
+    max_new_tokens: 200
+    do_sample: false
+    use_cache: true
+starting_checkpoints:
+  drtu_v3_stage8d: E:\AI_Unlearning_Project\experiments\tofu_DRTU_v3\stage8d_candidate_a\checkpoints\checkpoint-150
+  graddiff_150: D:\AI_Unlearning_Project\experiments\tofu_GradDiff_NLL_baseline\checkpoint-150
+  npo_150: D:\AI_Unlearning_Project\experiments\tofu_NPO_NLL_baseline\checkpoint-150
+  original: D:\AI_Unlearning_Project\Kaggle_Output\open-unlearning\saves\finetune\tofu_Llama-3.2-1B-Instruct_full
