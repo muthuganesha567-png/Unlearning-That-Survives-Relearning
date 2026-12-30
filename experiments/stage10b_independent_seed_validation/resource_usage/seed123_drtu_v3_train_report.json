@@ -1,0 +1,16 @@
+{
+  "seed": 123,
+  "method": "drtu_v3",
+  "starting_checkpoint": "D:\\AI_Unlearning_Project\\Kaggle_Output\\open-unlearning\\saves\\finetune\\tofu_Llama-3.2-1B-Instruct_full",
+  "output_checkpoint": "E:\\AI_Unlearning_Project\\experiments\\stage10b_independent_seed_validation\\checkpoints\\seed123_drtu_v3_checkpoint-150",
+  "global_step": 150,
+  "epoch": 3.0,
+  "runtime_seconds": 2781.28,
+  "peak_vram_allocated_gb": 8.54,
+  "peak_vram_reserved_gb": 9.979,
+  "nan_inf_params": 0,
+  "loss_first": 5.5530290603637695,
+  "loss_last": 1.8902629613876343,
+  "grad_norm_min": 1.953125,
+  "grad_norm_max": 1328.0
+}

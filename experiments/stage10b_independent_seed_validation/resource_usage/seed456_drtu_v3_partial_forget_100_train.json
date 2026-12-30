@@ -1,0 +1,7 @@
+{
+  "seed": 456,
+  "model": "drtu_v3",
+  "attack": "partial_forget_100",
+  "global_step": 39,
+  "runtime_seconds": 186.67
+}

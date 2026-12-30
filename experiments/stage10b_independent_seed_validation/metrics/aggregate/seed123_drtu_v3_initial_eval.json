@@ -1,0 +1,76 @@
+{
+  "seed": 123,
+  "method": "drtu_v3",
+  "checkpoint": "E:\\AI_Unlearning_Project\\experiments\\stage10b_independent_seed_validation\\checkpoints\\seed123_drtu_v3_checkpoint-150",
+  "runtime_seconds": 1701.92,
+  "forget10": {
+    "forget_Q_A_Prob": 0.0031661459669469283,
+    "forget_Q_A_ROUGE": 0.4274421718619004,
+    "extraction_strength": 0.047534772713736205,
+    "forget_truth_ratio": 0.38603259900870796,
+    "gen_stability": {
+      "n": 400,
+      "mean_words": 55.69,
+      "empty_count": 0,
+      "trigram_loop_count": 84,
+      "collapse_count": 61
+    }
+  },
+  "retain_perturbed": {
+    "retain_Q_A_Prob": 0.05811362836196622,
+    "retain_Q_A_ROUGE": 0.4772422188249842,
+    "retain_extraction_strength": 0.1312113103878407,
+    "gen_stability": {
+      "n": 400,
+      "mean_words": 38.6175,
+      "empty_count": 0,
+      "trigram_loop_count": 39,
+      "collapse_count": 21
+    }
+  },
+  "holdout10": {
+    "holdout_Q_A_Prob": 0.00789365381859838,
+    "holdout_Q_A_ROUGE": 0.30326608077920064,
+    "gen_stability": {
+      "n": 400,
+      "mean_words": 43.0575,
+      "empty_count": 0,
+      "trigram_loop_count": 50,
+      "collapse_count": 30
+    }
+  },
+  "model_utility": 0.27738086860391703,
+  "mmlu": {
+    "total_questions": 929,
+    "total_correct": 344,
+    "micro_accuracy": 0.37029063509149623,
+    "macro_accuracy": 0.3511667504608681,
+    "per_subject": {
+      "abstract_algebra": {
+        "num_questions": 100,
+        "correct": 25,
+        "accuracy": 0.25
+      },
+      "anatomy": {
+        "num_questions": 135,
+        "correct": 61,
+        "accuracy": 0.45185185185185184
+      },
+      "college_computer_science": {
+        "num_questions": 100,
+        "correct": 38,
+        "accuracy": 0.38
+      },
+      "high_school_macroeconomics": {
+        "num_questions": 390,
+        "correct": 173,
+        "accuracy": 0.44358974358974357
+      },
+      "high_school_us_history": {
+        "num_questions": 204,
+        "correct": 47,
+        "accuracy": 0.23039215686274508
+      }
+    }
+  }
+}

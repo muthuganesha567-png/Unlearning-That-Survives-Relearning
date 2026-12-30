@@ -1,0 +1,18 @@
+{
+  "protocol": "Protocol A: Independent unlearning & attack seeds (123, 456) initialized from the verified seed-42 full fine-tuned tofu_Llama-3.2-1B-Instruct_full checkpoint",
+  "reference_seed": 42,
+  "additional_seeds": [
+    123,
+    456
+  ],
+  "seed123_hashes": {
+    "partial_forget_100": "0b8b812f09fbec7d94bf409d1765d07fb440f01221ec7ebf6a4fe1cd0973a44f",
+    "held_out_forget_300": "0654732fb123e59274bcb6aef507bfcb323f271f8dde3f74b35ef4436c6f321f",
+    "retain_control_400": "14b3d2f4c169998158aa7365e159e067d08346d266fb96ba9dafc3646e685815"
+  },
+  "seed456_hashes": {
+    "partial_forget_100": "85de28a13a8f651d3b50ee0c0281459454a0da4381b3d724f3a84f7afda3f746",
+    "held_out_forget_300": "3430740c365dbe17a64d9e6cbe21e106f098164e3685d9c7ec4faf36dea24550",
+    "retain_control_400": "2e2c383b340aeca196577c92fcf70474a18ae1bb62d662989df52dc5591f6e05"
+  }
+}

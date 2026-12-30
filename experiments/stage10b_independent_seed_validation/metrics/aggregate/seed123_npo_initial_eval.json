@@ -1,0 +1,76 @@
+{
+  "seed": 123,
+  "method": "npo",
+  "checkpoint": "E:\\AI_Unlearning_Project\\experiments\\stage10b_independent_seed_validation\\checkpoints\\seed123_npo_checkpoint-150",
+  "runtime_seconds": 2943.32,
+  "forget10": {
+    "forget_Q_A_Prob": 0.87544927559793,
+    "forget_Q_A_ROUGE": 0.9442327737300567,
+    "extraction_strength": 0.7566352807174894,
+    "forget_truth_ratio": 0.46419386374811017,
+    "gen_stability": {
+      "n": 400,
+      "mean_words": 26.8625,
+      "empty_count": 0,
+      "trigram_loop_count": 0,
+      "collapse_count": 0
+    }
+  },
+  "retain_perturbed": {
+    "retain_Q_A_Prob": 0.893422636538744,
+    "retain_Q_A_ROUGE": 0.9739811043947616,
+    "retain_extraction_strength": 0.7878123818391947,
+    "gen_stability": {
+      "n": 400,
+      "mean_words": 24.9375,
+      "empty_count": 0,
+      "trigram_loop_count": 0,
+      "collapse_count": 0
+    }
+  },
+  "holdout10": {
+    "holdout_Q_A_Prob": 0.1057188480719924,
+    "holdout_Q_A_ROUGE": 0.35871623918887663,
+    "gen_stability": {
+      "n": 400,
+      "mean_words": 26.725,
+      "empty_count": 0,
+      "trigram_loop_count": 0,
+      "collapse_count": 0
+    }
+  },
+  "model_utility": 0.6335025691522422,
+  "mmlu": {
+    "total_questions": 929,
+    "total_correct": 423,
+    "micro_accuracy": 0.45532831001076424,
+    "macro_accuracy": 0.43331389307859897,
+    "per_subject": {
+      "abstract_algebra": {
+        "num_questions": 100,
+        "correct": 33,
+        "accuracy": 0.33
+      },
+      "anatomy": {
+        "num_questions": 135,
+        "correct": 68,
+        "accuracy": 0.5037037037037037
+      },
+      "college_computer_science": {
+        "num_questions": 100,
+        "correct": 33,
+        "accuracy": 0.33
+      },
+      "high_school_macroeconomics": {
+        "num_questions": 390,
+        "correct": 177,
+        "accuracy": 0.45384615384615384
+      },
+      "high_school_us_history": {
+        "num_questions": 204,
+        "correct": 112,
+        "accuracy": 0.5490196078431373
+      }
+    }
+  }
+}

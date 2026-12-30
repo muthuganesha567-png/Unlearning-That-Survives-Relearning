@@ -1,0 +1,16 @@
+{
+  "seed": 123,
+  "method": "graddiff",
+  "starting_checkpoint": "D:\\AI_Unlearning_Project\\Kaggle_Output\\open-unlearning\\saves\\finetune\\tofu_Llama-3.2-1B-Instruct_full",
+  "output_checkpoint": "E:\\AI_Unlearning_Project\\experiments\\stage10b_independent_seed_validation\\checkpoints\\seed123_graddiff_checkpoint-150",
+  "global_step": 150,
+  "epoch": 3.0,
+  "runtime_seconds": 2534.79,
+  "peak_vram_allocated_gb": 8.541,
+  "peak_vram_reserved_gb": 10.904,
+  "nan_inf_params": 0,
+  "loss_first": 0.01518211979418993,
+  "loss_last": -0.5495547652244568,
+  "grad_norm_min": 2.953125,
+  "grad_norm_max": 123.5
+}

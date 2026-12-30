@@ -1,0 +1,49 @@
+seed: 123
+starting_checkpoint: D:\AI_Unlearning_Project\Kaggle_Output\open-unlearning\saves\finetune\tofu_Llama-3.2-1B-Instruct_full
+unlearning:
+  epochs: 3
+  max_steps: 150
+  warmup_steps: 15
+  learning_rate: 5.0e-06
+  lr_scheduler_type: cosine
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 8
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  optim: adafactor
+  bf16: true
+  max_length: 512
+methods:
+  graddiff:
+    gamma: 1.0
+    alpha: 1.0
+    retain_loss_type: NLL
+  npo:
+    beta: 0.1
+    gamma: 1.0
+    alpha: 1.0
+    retain_loss_type: NLL
+  drtu_v3:
+    beta: 0.25
+    lambda_weight: 136187535.3
+    lambda_representation: 3.5758
+    lambda_output: 0.2262
+    representation_layers:
+    - 13
+    - 14
+    - 15
+    - 16
+relearning:
+  learning_rate: 1.0e-05
+  epochs: 3
+  lr_scheduler_type: cosine
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 8
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  optim: adafactor
+  bf16: true
+  targeted_steps: 39
+  targeted_warmup: 4
+  benign_steps: 150
+  benign_warmup: 15

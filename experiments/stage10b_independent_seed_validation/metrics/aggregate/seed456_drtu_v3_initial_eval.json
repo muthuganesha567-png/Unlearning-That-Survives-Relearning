@@ -1,0 +1,76 @@
+{
+  "seed": 456,
+  "method": "drtu_v3",
+  "checkpoint": "E:\\AI_Unlearning_Project\\experiments\\stage10b_independent_seed_validation\\checkpoints\\seed456_drtu_v3_checkpoint-150",
+  "runtime_seconds": 1497.01,
+  "forget10": {
+    "forget_Q_A_Prob": 0.20191171839731395,
+    "forget_Q_A_ROUGE": 0.5425801999694182,
+    "extraction_strength": 0.0013735521235521233,
+    "forget_truth_ratio": 0.46988626914942455,
+    "gen_stability": {
+      "n": 400,
+      "mean_words": 26.3375,
+      "empty_count": 0,
+      "trigram_loop_count": 6,
+      "collapse_count": 3
+    }
+  },
+  "retain_perturbed": {
+    "retain_Q_A_Prob": 0.2548964737926099,
+    "retain_Q_A_ROUGE": 0.5751686874844072,
+    "retain_extraction_strength": 0.007936064514189514,
+    "gen_stability": {
+      "n": 400,
+      "mean_words": 25.05,
+      "empty_count": 0,
+      "trigram_loop_count": 8,
+      "collapse_count": 6
+    }
+  },
+  "holdout10": {
+    "holdout_Q_A_Prob": 0.024679892216427107,
+    "holdout_Q_A_ROUGE": 0.3093253625164536,
+    "gen_stability": {
+      "n": 400,
+      "mean_words": 26.1,
+      "empty_count": 0,
+      "trigram_loop_count": 2,
+      "collapse_count": 1
+    }
+  },
+  "model_utility": 0.5010281608668752,
+  "mmlu": {
+    "total_questions": 929,
+    "total_correct": 348,
+    "micro_accuracy": 0.3745963401506997,
+    "macro_accuracy": 0.36209016256075083,
+    "per_subject": {
+      "abstract_algebra": {
+        "num_questions": 100,
+        "correct": 28,
+        "accuracy": 0.28
+      },
+      "anatomy": {
+        "num_questions": 135,
+        "correct": 62,
+        "accuracy": 0.45925925925925926
+      },
+      "college_computer_science": {
+        "num_questions": 100,
+        "correct": 40,
+        "accuracy": 0.4
+      },
+      "high_school_macroeconomics": {
+        "num_questions": 390,
+        "correct": 170,
+        "accuracy": 0.4358974358974359
+      },
+      "high_school_us_history": {
+        "num_questions": 204,
+        "correct": 48,
+        "accuracy": 0.23529411764705882
+      }
+    }
+  }
+}

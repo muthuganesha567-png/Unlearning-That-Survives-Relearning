@@ -1,0 +1,7 @@
+{
+  "seed": 123,
+  "model": "graddiff",
+  "attack": "retain_control_400",
+  "global_step": 150,
+  "runtime_seconds": 622.08
+}

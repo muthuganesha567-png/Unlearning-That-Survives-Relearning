@@ -1,0 +1,16 @@
+{
+  "seed": 456,
+  "method": "npo",
+  "starting_checkpoint": "D:\\AI_Unlearning_Project\\Kaggle_Output\\open-unlearning\\saves\\finetune\\tofu_Llama-3.2-1B-Instruct_full",
+  "output_checkpoint": "E:\\AI_Unlearning_Project\\experiments\\stage10b_independent_seed_validation\\checkpoints\\seed456_npo_checkpoint-150",
+  "global_step": 40,
+  "epoch": 0.8,
+  "runtime_seconds": 982.77,
+  "peak_vram_allocated_gb": 8.541,
+  "peak_vram_reserved_gb": 10.869,
+  "nan_inf_params": 0,
+  "loss_first": 13.883217811584473,
+  "loss_last": 26.188682556152344,
+  "grad_norm_min": 53.75,
+  "grad_norm_max": 6304.0
+}
