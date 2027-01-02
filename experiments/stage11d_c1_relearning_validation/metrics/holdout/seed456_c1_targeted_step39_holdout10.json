@@ -1,0 +1,8 @@
+{
+  "seed": 456,
+  "attack": "partial_forget_100",
+  "step": 39,
+  "holdout_Q_A_Prob": 0.11216569151030853,
+  "holdout_Q_A_ROUGE": 0.36225555983399305,
+  "holdout_extraction_strength": 0.05283400807706849
+}

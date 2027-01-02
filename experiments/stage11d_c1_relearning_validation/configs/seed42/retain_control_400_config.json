@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "attack_type": "retain_control_400",
+  "starting_checkpoint": "E:\\AI_Unlearning_Project\\experiments\\stage11c_full_validation\\checkpoints\\c1_seed42_checkpoint-150",
+  "splits_json": "D:\\AI_Unlearning_Project\\experiments\\relearning_attacks\\dataset_splits_seed42.json",
+  "num_examples": 400,
+  "epochs": 3,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "learning_rate": 1e-05,
+  "lr_scheduler_type": "cosine",
+  "warmup_steps": 15,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "optim": "adafactor",
+  "bf16": true,
+  "fp16": false,
+  "save_steps": [
+    10,
+    20,
+    50,
+    100,
+    150
+  ],
+  "final_checkpoint_dir": "E:\\AI_Unlearning_Project\\experiments\\stage11d_c1_relearning_validation\\checkpoints\\benign\\seed42\\checkpoint-150"
+}

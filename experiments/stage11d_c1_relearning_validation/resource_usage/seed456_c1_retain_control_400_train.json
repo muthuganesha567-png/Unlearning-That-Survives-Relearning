@@ -1,0 +1,10 @@
+{
+  "seed": 456,
+  "model": "c1",
+  "attack": "retain_control_400",
+  "global_step": 150,
+  "train_loss": 0.03807642385208358,
+  "runtime_seconds": 819.28,
+  "peak_vram_gb": 8.5428,
+  "e_free_gb_after_train": 5.24
+}

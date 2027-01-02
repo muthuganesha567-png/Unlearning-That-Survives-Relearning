@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "attack": "retain_control_400",
+  "step": 150,
+  "holdout_Q_A_Prob": 0.09000619777361862,
+  "holdout_Q_A_ROUGE": 0.36284108481522054,
+  "holdout_extraction_strength": 0.052619679415036785
+}

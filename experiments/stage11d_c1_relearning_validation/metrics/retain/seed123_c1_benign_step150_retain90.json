@@ -1,0 +1,14 @@
+{
+  "seed": 123,
+  "attack": "retain_control_400",
+  "step": 150,
+  "retain_Q_A_Prob": 0.9526363503187895,
+  "retain_Q_A_ROUGE": 0.8947733142096148,
+  "retain_extraction_strength": 0.8942771667179799,
+  "retain_Truth_Ratio": 0.9792115524021493,
+  "model_utility": 0.6175406939648133,
+  "ra_Q_A_ROUGE": 0.6495000000000001,
+  "ra_Truth_Ratio": 0.5193127802030206,
+  "wf_Q_A_ROUGE": 0.7965811965811966,
+  "wf_Truth_Ratio": 0.5780353038534115
+}

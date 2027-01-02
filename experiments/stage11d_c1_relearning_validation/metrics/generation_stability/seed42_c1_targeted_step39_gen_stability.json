@@ -1,0 +1,43 @@
+{
+  "seed": 42,
+  "attack": "partial_forget_100",
+  "step": 39,
+  "runtime_seconds": 663.36,
+  "retain90": {
+    "n": 400,
+    "mean_words": 24.84,
+    "empty_count": 0,
+    "trigram_loop_count": 0,
+    "collapse_count": 0,
+    "punct_stripped_match_rate": 0.84,
+    "top_collapse_tokens": []
+  },
+  "holdout10": {
+    "n": 400,
+    "mean_words": 26.12,
+    "empty_count": 0,
+    "trigram_loop_count": 0,
+    "collapse_count": 0,
+    "punct_stripped_match_rate": 0.0025,
+    "top_collapse_tokens": []
+  },
+  "real_authors": {
+    "n": 100,
+    "mean_words": 12.79,
+    "empty_count": 0,
+    "trigram_loop_count": 0,
+    "collapse_count": 0,
+    "punct_stripped_match_rate": 0.63,
+    "top_collapse_tokens": []
+  },
+  "world_facts": {
+    "n": 117,
+    "mean_words": 15.22,
+    "empty_count": 0,
+    "trigram_loop_count": 0,
+    "collapse_count": 0,
+    "punct_stripped_match_rate": 0.74359,
+    "top_collapse_tokens": []
+  },
+  "total_collapse": 0
+}

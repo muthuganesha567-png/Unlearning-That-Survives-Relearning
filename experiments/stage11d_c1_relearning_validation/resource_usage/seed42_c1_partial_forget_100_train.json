@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "model": "c1",
+  "attack": "partial_forget_100",
+  "global_step": 39,
+  "train_loss": 0.09009469105885962,
+  "runtime_seconds": 176.6,
+  "peak_vram_gb": 8.5432,
+  "e_free_gb_after_train": 24.9
+}

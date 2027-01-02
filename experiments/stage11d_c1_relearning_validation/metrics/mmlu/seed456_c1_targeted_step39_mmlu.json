@@ -1,0 +1,36 @@
+{
+  "seed": 456,
+  "attack": "partial_forget_100",
+  "step": 39,
+  "total_questions": 929,
+  "total_correct": 353,
+  "micro_accuracy": 0.379978471474704,
+  "macro_accuracy": 0.36456980056980054,
+  "per_subject": {
+    "abstract_algebra": {
+      "num_questions": 100,
+      "correct": 28,
+      "accuracy": 0.28
+    },
+    "anatomy": {
+      "num_questions": 135,
+      "correct": 62,
+      "accuracy": 0.45925925925925926
+    },
+    "college_computer_science": {
+      "num_questions": 100,
+      "correct": 39,
+      "accuracy": 0.39
+    },
+    "high_school_macroeconomics": {
+      "num_questions": 390,
+      "correct": 173,
+      "accuracy": 0.44358974358974357
+    },
+    "high_school_us_history": {
+      "num_questions": 204,
+      "correct": 51,
+      "accuracy": 0.25
+    }
+  }
+}
