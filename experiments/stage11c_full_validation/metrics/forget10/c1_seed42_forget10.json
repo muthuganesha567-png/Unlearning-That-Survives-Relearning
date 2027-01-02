@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "forget_Q_A_Prob": 0.7605985682336904,
+  "forget_Q_A_ROUGE": 0.7833662178283906,
+  "extraction_strength": 0.6771466517030612,
+  "forget_truth_ratio": 0.45828231941550096,
+  "punct_stripped_recovery": 0.3925
+}

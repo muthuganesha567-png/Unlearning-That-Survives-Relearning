@@ -1,0 +1,6 @@
+{
+  "seed": 456,
+  "holdout_Q_A_Prob": 0.0817837286530994,
+  "holdout_Q_A_ROUGE": 0.3547881799128242,
+  "holdout_extraction_strength": 0.051124870109865335
+}

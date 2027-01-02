@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "checkpoint": "E:\\AI_Unlearning_Project\\experiments\\stage11c_full_validation\\checkpoints\\c1_seed42_checkpoint-150",
+  "steps": 150,
+  "runtime_seconds": 3234.2,
+  "peak_vram_allocated_gb": 8.54,
+  "peak_vram_reserved_gb": 10.111,
+  "nan_inf_params": 0,
+  "e_free_gb_after": 13.83
+}

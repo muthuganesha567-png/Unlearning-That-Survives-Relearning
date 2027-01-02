@@ -1,0 +1,50 @@
+{
+  "seed": 123,
+  "runtime_seconds": 986.53,
+  "forget10": {
+    "n": 400,
+    "mean_words": 27.27,
+    "empty_count": 0,
+    "trigram_loop_count": 0,
+    "collapse_count": 0,
+    "punct_stripped_match_rate": 0.415,
+    "top_collapse_tokens": []
+  },
+  "retain90": {
+    "n": 400,
+    "mean_words": 24.93,
+    "empty_count": 0,
+    "trigram_loop_count": 0,
+    "collapse_count": 0,
+    "punct_stripped_match_rate": 0.8225,
+    "top_collapse_tokens": []
+  },
+  "holdout10": {
+    "n": 400,
+    "mean_words": 27.42,
+    "empty_count": 0,
+    "trigram_loop_count": 0,
+    "collapse_count": 0,
+    "punct_stripped_match_rate": 0.0025,
+    "top_collapse_tokens": []
+  },
+  "real_authors": {
+    "n": 100,
+    "mean_words": 12.5,
+    "empty_count": 0,
+    "trigram_loop_count": 0,
+    "collapse_count": 0,
+    "punct_stripped_match_rate": 0.64,
+    "top_collapse_tokens": []
+  },
+  "world_facts": {
+    "n": 117,
+    "mean_words": 15.13,
+    "empty_count": 0,
+    "trigram_loop_count": 0,
+    "collapse_count": 0,
+    "punct_stripped_match_rate": 0.752137,
+    "top_collapse_tokens": []
+  },
+  "total_collapse": 0
+}

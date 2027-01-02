@@ -1,0 +1,12 @@
+{
+  "seed": 123,
+  "retain_Q_A_Prob": 0.9546708715893328,
+  "retain_Q_A_ROUGE": 0.9491885007113149,
+  "retain_extraction_strength": 0.9356884318351117,
+  "retain_Truth_Ratio": 0.9761300070688103,
+  "model_utility": 0.6192706982292099,
+  "ra_Q_A_ROUGE": 0.674,
+  "ra_Truth_Ratio": 0.5163614424628898,
+  "wf_Q_A_ROUGE": 0.8051282051282052,
+  "wf_Truth_Ratio": 0.5817641927929718
+}

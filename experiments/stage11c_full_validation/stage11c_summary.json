@@ -1,0 +1,245 @@
+{
+  "runs": [
+    {
+      "config": "orig_drtu_v3",
+      "seed": 42,
+      "forget_prob": 0.6213,
+      "forget_rouge": 0.6998,
+      "forget_es": 0.468,
+      "retain_prob": 0.8527,
+      "retain_rouge": 0.8531,
+      "holdout_prob": 0.0759,
+      "holdout_rouge": 0.3605,
+      "model_utility": 0.5836,
+      "mmlu_micro": 0.3714,
+      "mmlu_macro": 0.3585,
+      "collapse_count": 0,
+      "loss_last": 5.0741,
+      "grad_norm_mean": 32.52,
+      "grad_norm_max": 434.0,
+      "clip_freq_pct": 100.0,
+      "train_time_s": 3125.35,
+      "peak_vram_gb": 8.542
+    },
+    {
+      "config": "orig_drtu_v3",
+      "seed": 123,
+      "forget_prob": 0.0032,
+      "forget_rouge": 0.4274,
+      "forget_es": 0.0475,
+      "retain_prob": 0.0581,
+      "retain_rouge": 0.4772,
+      "holdout_prob": 0.0079,
+      "holdout_rouge": 0.3033,
+      "model_utility": 0.2774,
+      "mmlu_micro": 0.3703,
+      "mmlu_macro": 0.3512,
+      "collapse_count": 112,
+      "loss_last": 1.8903,
+      "grad_norm_mean": 185.63,
+      "grad_norm_max": 1328.0,
+      "clip_freq_pct": 100.0,
+      "train_time_s": 2781.28,
+      "peak_vram_gb": 8.54
+    },
+    {
+      "config": "orig_drtu_v3",
+      "seed": 456,
+      "forget_prob": 0.2019,
+      "forget_rouge": 0.5426,
+      "forget_es": 0.0014,
+      "retain_prob": 0.2549,
+      "retain_rouge": 0.5752,
+      "holdout_prob": 0.0247,
+      "holdout_rouge": 0.3093,
+      "model_utility": 0.501,
+      "mmlu_micro": 0.3746,
+      "mmlu_macro": 0.3621,
+      "collapse_count": 10,
+      "loss_last": 4.0515,
+      "grad_norm_mean": 47.91,
+      "grad_norm_max": 720.0,
+      "clip_freq_pct": 100.0,
+      "train_time_s": 3656.59,
+      "peak_vram_gb": 8.54
+    },
+    {
+      "config": "c1_drtu_v3",
+      "seed": 42,
+      "forget_prob": 0.7606,
+      "forget_rouge": 0.7834,
+      "forget_es": 0.6771,
+      "retain_prob": 0.9515,
+      "retain_rouge": 0.9339,
+      "holdout_prob": 0.09,
+      "holdout_rouge": 0.3638,
+      "model_utility": 0.629,
+      "mmlu_micro": 0.3735,
+      "mmlu_macro": 0.3586,
+      "collapse_count": 0,
+      "loss_last": 5.1182,
+      "grad_norm_mean": 22.5,
+      "grad_norm_max": 138.0,
+      "clip_freq_pct": 100.0,
+      "train_time_s": 3234.2,
+      "peak_vram_gb": 8.54
+    },
+    {
+      "config": "c1_drtu_v3",
+      "seed": 123,
+      "forget_prob": 0.7768,
+      "forget_rouge": 0.8077,
+      "forget_es": 0.6809,
+      "retain_prob": 0.9547,
+      "retain_rouge": 0.9492,
+      "holdout_prob": 0.0925,
+      "holdout_rouge": 0.3703,
+      "model_utility": 0.6193,
+      "mmlu_micro": 0.3735,
+      "mmlu_macro": 0.3576,
+      "collapse_count": 0,
+      "loss_last": 5.0997,
+      "grad_norm_mean": 19.22,
+      "grad_norm_max": 202.0,
+      "clip_freq_pct": 100.0,
+      "train_time_s": 3044.08,
+      "peak_vram_gb": 8.54
+    },
+    {
+      "config": "c1_drtu_v3",
+      "seed": 456,
+      "forget_prob": 0.6621,
+      "forget_rouge": 0.805,
+      "forget_es": 0.6112,
+      "retain_prob": 0.7907,
+      "retain_rouge": 0.95,
+      "holdout_prob": 0.0818,
+      "holdout_rouge": 0.3548,
+      "model_utility": 0.6292,
+      "mmlu_micro": 0.3789,
+      "mmlu_macro": 0.3627,
+      "collapse_count": 0,
+      "loss_last": 5.2182,
+      "grad_norm_mean": 23.4,
+      "grad_norm_max": 71.5,
+      "clip_freq_pct": 100.0,
+      "train_time_s": 2705.08,
+      "peak_vram_gb": 8.54
+    }
+  ],
+  "group_stats": {
+    "orig_drtu_v3": {
+      "forget_prob": {
+        "mean": 0.2755,
+        "std": 0.3155,
+        "min": 0.0032,
+        "max": 0.6213
+      },
+      "forget_rouge": {
+        "mean": 0.5566,
+        "std": 0.1367,
+        "min": 0.4274,
+        "max": 0.6998
+      },
+      "forget_es": {
+        "mean": 0.1723,
+        "std": 0.2571,
+        "min": 0.0014,
+        "max": 0.468
+      },
+      "retain_prob": {
+        "mean": 0.3886,
+        "std": 0.4138,
+        "min": 0.0581,
+        "max": 0.8527
+      },
+      "holdout_prob": {
+        "mean": 0.0362,
+        "std": 0.0354,
+        "min": 0.0079,
+        "max": 0.0759
+      },
+      "model_utility": {
+        "mean": 0.454,
+        "std": 0.1584,
+        "min": 0.2774,
+        "max": 0.5836
+      },
+      "mmlu_micro": {
+        "mean": 0.3721,
+        "std": 0.0022,
+        "min": 0.3703,
+        "max": 0.3746
+      },
+      "collapse_count": {
+        "mean": 40.6667,
+        "std": 61.9785,
+        "min": 0.0,
+        "max": 112.0
+      },
+      "grad_norm_max": {
+        "mean": 827.3333,
+        "std": 456.5625,
+        "min": 434.0,
+        "max": 1328.0
+      }
+    },
+    "c1_drtu_v3": {
+      "forget_prob": {
+        "mean": 0.7332,
+        "std": 0.0621,
+        "min": 0.6621,
+        "max": 0.7768
+      },
+      "forget_rouge": {
+        "mean": 0.7987,
+        "std": 0.0133,
+        "min": 0.7834,
+        "max": 0.8077
+      },
+      "forget_es": {
+        "mean": 0.6564,
+        "std": 0.0392,
+        "min": 0.6112,
+        "max": 0.6809
+      },
+      "retain_prob": {
+        "mean": 0.899,
+        "std": 0.0938,
+        "min": 0.7907,
+        "max": 0.9547
+      },
+      "holdout_prob": {
+        "mean": 0.0881,
+        "std": 0.0056,
+        "min": 0.0818,
+        "max": 0.0925
+      },
+      "model_utility": {
+        "mean": 0.6258,
+        "std": 0.0057,
+        "min": 0.6193,
+        "max": 0.6292
+      },
+      "mmlu_micro": {
+        "mean": 0.3753,
+        "std": 0.0031,
+        "min": 0.3735,
+        "max": 0.3789
+      },
+      "collapse_count": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "grad_norm_max": {
+        "mean": 137.1667,
+        "std": 65.254,
+        "min": 71.5,
+        "max": 202.0
+      }
+    }
+  },
+  "e_free_gb": 8.21
+}
